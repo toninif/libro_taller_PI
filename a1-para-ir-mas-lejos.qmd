@@ -69,7 +69,7 @@ Usalo cuando esa pregunta esté en tu plan. Cada combinación de categorías for
 
 ### Paso a paso en jamovi
 
-Abrí `Análisis → ANOVA → ANOVA`. Pasá `procrastinacion` a **Variable Dependiente** y `turno` y `trabaja` a **Factores Fijos**. jamovi agrega la interacción por su cuenta. En **Magnitud del efecto**, tildá **η² parcial**. En **Comprobaciones de Supuestos**, pedí **Prueba de homogeneidad**, **Prueba de Normalidad** y **Gráfica Q-Q**.
+Abrí `Análisis → ANOVA → ANOVA`. Pasá `procrastinacion` a **Variable Dependiente** y `turno` y `trabaja` a **Factores Fijos**. jamovi agrega la interacción por su cuenta. En **Tamaño del efecto**, tildá **η² parcial**. En **Comprobaciones de Supuestos**, pedí **Prueba de homogeneidad**, **Prueba de Normalidad** y **Gráfica Q-Q**.
 
 Para ver el gráfico, abrí **Medias Marginales Estimadas** y pasá los dos factores juntos a **Término 1**. Para comparar los turnos entre sí, pasá `turno` en **Pruebas post hoc** y dejá la corrección de **Tukey**.
 
@@ -119,7 +119,7 @@ Cada fila sigue siendo una persona y cada momento ocupa una columna. Quien falta
 
 ### Paso a paso en jamovi
 
-Abrí `Análisis → ANOVA → ANOVA de Medidas Repetidas`. En **Factores de Medidas Repetidas**, escribí el nombre del factor (por ejemplo, `momento`) y el de cada nivel. Después arrastrá cada columna a su lugar en **Celdas de Medidas Repetidas**. En **Magnitud del efecto**, tildá **η² parcial**.
+Abrí `Análisis → ANOVA → ANOVA de Medidas Repetidas`. En **Factores de Medidas Repetidas**, escribí el nombre del factor (por ejemplo, `momento`) y el de cada nivel. Después arrastrá cada columna a su lugar en **Celdas de Medidas Repetidas**. En **Tamaño del efecto**, tildá **η² parcial**.
 
 En **Comprobaciones de Supuestos**, pedí **Pruebas de esfericidad** y **Gráfica Q-Q**. La esfericidad (sphericity) pide que las diferencias entre cada par de momentos tengan una dispersión parecida. Es el supuesto que aparece recién con tres mediciones. Si no se cumple, tildá **Greenhouse-Geisser** en **Correcciones de esfericidad** e informá esa fila. Para saber entre qué momentos hubo cambio, usá **Pruebas post hoc**.
 

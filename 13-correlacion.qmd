@@ -15,7 +15,7 @@ El coeficiente de Pearson, *r*, va de −1 a 1. Un valor positivo indica que val
 
 ## Paso a paso en jamovi
 
-Abrí `Análisis → Regresión → Matriz de correlación`. Pasá `horas_estudio` y `procrastinacion` a **Variables**. En **Coeficientes de Correlación**, dejá tildado **Pearson**; en **Opciones Adicionales**, pedí el valor *p*, *N* e intervalo de confianza. Antes de leer el coeficiente, activá el gráfico **Matriz de correlación** en este mismo panel o pedí un diagrama de dispersión en la solapa **Tramas**.
+Abrí `Análisis → Regresión → Matriz de correlación`. Pasá `horas_estudio` y `procrastinacion` a **Variables**. En **Coeficientes de Correlación**, dejá tildado **Pearson**; en **Opciones Adicionales**, pedí el valor *p*, *N* e intervalo de confianza. Antes de leer el coeficiente, activá el gráfico **Matriz de correlación** en este mismo panel o pedí un diagrama de dispersión en la solapa **Gráficos**.
 
 El gráfico permite ver si la relación es aproximadamente lineal, si un único caso está empujando el resultado o si hay grupos ocultos. Una nube con forma de U puede tener un *r* cercano a 0 aunque haya una relación clara, porque Pearson resume una relación lineal.
 

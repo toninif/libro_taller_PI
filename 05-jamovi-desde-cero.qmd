@@ -8,11 +8,11 @@ En jamovi los resultados se recalculan cada vez que cambiás una opción del an�
 
 ## Instalar y abrir
 
-jamovi es gratuito y funciona en Windows, macOS y Linux. También existe una versión en la nube que corre en el navegador sin instalar nada (pero no nos metamos con eso). Descargalo desde jamovi.org y elegí la versión de escritorio para tu sistema operativo. Al momento de escribir este recurso se usa como referencia jamovi 2.7.31. Si tu versión difiere, las opciones que se describen acá pueden estar en un menú con otro nombre, pero la lógica es la misma. El libro sigue la interfaz en español; si la ves en otro idioma, elegí **Preferencias → Idioma → Español** desde el botón de opciones de arriba a la derecha.
+jamovi es gratuito y funciona en Windows, macOS y Linux. También existe una versión en la nube que corre en el navegador sin instalar nada (pero no nos metamos con eso). Descargalo desde jamovi.org y elegí la versión de escritorio para tu sistema operativo. Este libro sigue los nombres de jamovi 2.7.41. Si tu versión es anterior, algunas opciones pueden tener otro nombre, pero la lógica es la misma. En la @sec-nombres-jamovi está la lista de los que cambiaron. El libro sigue la interfaz en español; si la ves en otro idioma, elegí **Preferencias → Idioma → Español** desde el botón de opciones de arriba a la derecha.
 
 Al abrir jamovi por primera vez vas a ver una planilla vacía y varias solapas arriba. Las dos que más vas a usar son **Datos** y **Análisis**. Esa distinción es lo primero que tenés que notar. En **Datos** revisás la base y las variables; en **Análisis** elegís los procedimientos y sus opciones. Vas a pasar la mayor parte del tiempo yendo de una a la otra.
 
-Podés ver un video sobre cómo descargar e instalar el programa aquí abajo:
+Podés ver un video sobre cómo descargar e instalar el programa aquí abajo. Si en este video o en los de otros capítulos un menú aparece con otro nombre, guiate por el texto:
 
 {{< video https://youtu.be/D0P9O8gVdE0 aspect-ratio="16x9" >}}
 
@@ -70,4 +70,4 @@ Con la base importada y guardada, en el próximo capítulo vas a transformarla s
 
 ## Referencias
 
-The jamovi project. (2026). *jamovi* (Version 2.7.31) \[Computer software\]. https://www.jamovi.org
+The jamovi project. (2026). *jamovi* (Version 2.7.41) \[Computer software\]. https://www.jamovi.org

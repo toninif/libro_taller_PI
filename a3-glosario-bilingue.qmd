@@ -32,7 +32,7 @@ Este glosario cumple dos funciones. Como glosario, reúne los términos que usa 
 |---|---|---|
 | Media (*M*) | Mean (*M*) | Promedio aritmético de una variable continua. |
 | Mediana | Median | Valor que deja la mitad de los casos por debajo y la mitad por encima. |
-| Desvío estándar (*DE*) | Standard deviation (*SD*) | Medida de cuánto se dispersan los valores alrededor de la media. |
+| Desvío estándar (*DE*) | Standard deviation (*SD*) | Medida de cuánto se dispersan los valores alrededor de la media. jamovi la rotula DT, por desviación típica. |
 | Mínimo, máximo | Minimum, maximum | Valor más bajo y más alto observados en una variable. |
 | Frecuencia, conteo | Frequency, count | Cantidad de casos en una categoría. |
 | Distribución | Distribution | Forma en que se reparten los valores de una variable. |
@@ -83,7 +83,7 @@ Este glosario cumple dos funciones. Como glosario, reúne los términos que usa 
 ::: {.table-responsive}
 | Término (ES) | Término (EN) | Definición |
 |---|---|---|
-| Tramas | Plots | Nombre que jamovi 2.7.31 les da a los gráficos en sus menús en español. |
+| Gráficos | Plots | Solapa de jamovi, y sección de algunos análisis, donde pedís los gráficos. Las versiones anteriores la llaman Tramas. |
 | Gráfico de barras | Bar chart, bar plot | Representa cantidades por categoría con la altura de barras sobre un eje común. |
 | Histograma | Histogram | Muestra la distribución de una variable continua en intervalos. |
 | Diagrama de caja | Box plot | Resume la distribución con mediana, cuartiles y valores alejados. |

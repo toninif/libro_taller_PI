@@ -5,14 +5,32 @@ jamovi es gratuito y de código abierto. Este apéndice reúne los pasos de inst
 ## Instalar jamovi
 
 1. Entrá a [jamovi.org](https://www.jamovi.org/) y abrí la sección de descargas.
-2. Elegí la versión para tu sistema operativo (Windows, macOS o Linux). Para trabajar sin conexión, descargá la versión de escritorio (*desktop*), no la de la nube.
+2. Elegí la versión para tu sistema operativo (Windows, macOS o Linux). Para trabajar sin conexión, descargá la versión de escritorio (*desktop*), no la de la nube. Si el sitio ofrece dos, elegí *solid*, que es la estable y la que sigue este libro. La otra, *current*, recibe antes las novedades.
 3. Instalá el archivo descargado como cualquier programa y abrilo. La primera pantalla ya muestra la planilla vacía, con las solapas **Datos** y **Análisis** arriba.
 
 Este libro usa los comandos de la interfaz en español. Si jamovi aparece en otro idioma, abrí el botón de opciones de arriba a la derecha y elegí **Preferencias → Idioma → Español**. El cambio se aplica a las solapas, los menús de análisis y las opciones de cada panel.
 
+## Si los nombres no coinciden {#sec-nombres-jamovi}
+
+El libro usa los nombres de jamovi 2.7.41. Entre la 2.7.34 y la 2.7.37 cambió la traducción al español. Si tenés una versión anterior, o si un video muestra otro nombre, esta tabla te dice cuál es cuál. Entre la 2.7.30 y la 2.7.41, las opciones que usa el libro siguen en el mismo lugar y hacen lo mismo. La serie 28 (*current*) usa los mismos nombres que el libro.
+
+::: {.table-responsive}
+| En este libro | En versiones anteriores |
+|---|---|
+| **Gráficos** (la solapa y la sección de cada análisis) | Tramas |
+| **Gráfico de dispersión** | Trama de Dispersión |
+| **Gráfico de barras** | Trama de Barra |
+| **Gráfico Q-Q** | Trama Q-Q |
+| **Variables de agrupación** | Agrupar Variable |
+| **Tamaño del efecto** | Magnitud del efecto |
+| **U de Mann-Whitney** | Mann-Whitney U |
+| **gl** (grados de libertad) | df |
+| **DT** (desviación típica, que en el informe es *DE*) | DE |
+:::
+
 ## Agregar módulos
 
-Los análisis del libro y los gráficos de la solapa **Tramas** vienen de fábrica. Para funciones adicionales, jamovi usa **módulos** que se instalan en unos clics, sin reiniciar el programa.
+Los análisis del libro y los gráficos de la solapa **Gráficos** vienen de fábrica. Para funciones adicionales, jamovi usa **módulos** que se instalan en unos clics, sin reiniciar el programa.
 
 1. Hacé clic en el botón **Módulos** (el signo `+` grande, arriba a la derecha).
 2. Elegí **Biblioteca jamovi**. Se abre el catálogo de módulos disponibles.
@@ -22,7 +40,7 @@ Los análisis del libro y los gráficos de la solapa **Tramas** vienen de fábri
 
 | Módulo | Para qué sirve | Cómo se consigue |
 |---|---|---|
-| **jmvplots** | Módulo oficial basado en *ggplot2*, para armar gráficos con más control de formato. | Ya viene en la solapa **Tramas** desde jamovi 2.7. |
+| **jmvplots** | Módulo oficial basado en *ggplot2*, para armar gráficos con más control de formato. | Ya viene en la solapa **Gráficos** desde jamovi 2.7. |
 | **jjstatsplot** | Basado en *ggstatsplot*. Genera gráficos "listos para publicar" que integran el gráfico, el test y el tamaño de efecto en una sola imagen. | Se instala desde **Biblioteca jamovi**. |
 
 No los necesitás para completar los capítulos del libro. Son un buen paso siguiente cuando un gráfico va a un póster o a un artículo. Ver @sec-pensar-graficos y las [paletas de colores accesibles](a2-paletas-accesibles.qmd).

@@ -169,8 +169,21 @@ Fernando aprobó el 2026-09-10 orientar todo el recorrido al proyecto del estudi
 | 2026-09-08 | Publicar la versión actual como repositorio y sitio públicos; mantener el apéndice avanzado diferido | Fernando necesita leer el libro en la tablet y acepta la visibilidad pública | Fernando |
 | 2026-09-12 | Enfoque bilingüe: glosar el término en inglés entre paréntesis en la primera aparición del término clave, sin repetir dentro del mismo capítulo (patrón del cap. 05); el glosario bilingüe (@sec-glosario) es el mapa maestro | Que el estudiante reconozca los términos de la interfaz de jamovi y de los papers sin recargar la lectura | Fernando |
 | 2026-12-26 | Escribir el apéndice `a1-para-ir-mas-lejos.qmd` (regresión lineal, ANOVA factorial y de medidas repetidas). Reemplaza el estado diferido de AP1 | Dar un paso siguiente a quien lo necesite, fuera del núcleo de la materia | Fernando |
+| 2026-12-26 | Seguir los nombres de la interfaz en español de jamovi 2.7.41, la estable actual, en lugar de los de la 2.7.31. El apéndice 5 conserva la tabla de nombres anteriores | Es la versión que van a instalar los estudiantes | Fernando |
 
 ## Registro de actividad
+
+### Menús de la versión actual de jamovi — Claude — 2026-12-26
+
+**MENUS-2741 | EN REVISIÓN — Claude — 2026-12-26.** Fernando pidió pasar los nombres de los menús a la versión actual. Va en la rama `menus-jamovi-actual`, que ya incluye las correcciones y el apéndice.
+
+**Versión.** Las notas de publicación de jamovi listan dos canales: *solid* (2.7.41, 21 de octubre de 2026) y *current* (serie 28). El libro sigue la 2.7.41. Los nombres que usa el libro son idénticos en la 28.24.
+
+**Qué cambió desde la 2.7.31.** Solo nombres: Tramas a Gráficos, Trama de Dispersión a Gráfico de dispersión, Trama de Barra a Gráfico de barras, Trama Q-Q a Gráfico Q-Q, Agrupar Variable a Variables de agrupación, Magnitud del efecto a Tamaño del efecto, Mann-Whitney U a U de Mann-Whitney, df a gl y DE a DT. Los seis primeros llegaron con la 2.7.34 y los tres últimos con la 2.7.37. Comparadas las definiciones de paneles y opciones de `jmv` y `jmvplots` entre la 2.7.30 y la 2.7.41, ninguna opción cambió de lugar ni de valor por defecto. En los análisis del libro tampoco cambió el cálculo. Sí cambió el de Wilcoxon cuando hay empates o diferencias iguales a cero, pero el libro no informa resultados de esa prueba. El lector de archivos `.omv` es el mismo.
+
+**Archivos.** 05, 07, 10 a 15, 17, a1, a3, a5 (con una tabla de nombres anteriores), `GUIA_EDITORIAL.md` y la lista pendiente de `VALIDACION_ESTADISTICA.md`. No se tocaron las menciones a la 2.7.31 que describen con qué versión se validaron los datos en septiembre, en `VALIDACION_ESTADISTICA.md` y `datos/README.md`.
+
+**Pendiente.** El recorrido en la aplicación (Q01), ahora con la 2.7.41. Los seis videos no se pudieron ver, así que 05 avisa que pueden mostrar otros nombres.
 
 ### Revisión final del libro — Claude — 2026-12-26
 
@@ -188,7 +201,7 @@ Fernando aprobó el 2026-09-10 orientar todo el recorrido al proyecto del estudi
 
 **Validación.** `quarto render` completo exitoso con Quarto 1.9.37 (24 páginas), sin referencias cruzadas rotas, con enlaces locales y descargas comprobados y páginas revisadas en 1440 y 390 px. `git diff --check` sin errores.
 
-**Pendiente para Fernando.** (1) La versión estable actual de jamovi (2.7.41, octubre de 2026) cambió varias etiquetas en español: Tramas pasó a Gráficos, Trama de Barra a Gráfico de barras, Trama Q-Q a Gráfico Q-Q, Agrupar Variable a Variables de agrupación, Magnitud del efecto a Tamaño del efecto y df a gl. Falta decidir si el libro pasa de la 2.7.31 a la estable actual. (2) El recorrido en la aplicación que cierra Q01. (3) El contenido de los seis videos, que no se pudo ver desde esta sesión.
+**Pendiente para Fernando.** (1) La versión estable actual de jamovi (2.7.41, octubre de 2026) cambió varias etiquetas en español: Tramas pasó a Gráficos, Trama de Barra a Gráfico de barras, Trama Q-Q a Gráfico Q-Q, Agrupar Variable a Variables de agrupación, Magnitud del efecto a Tamaño del efecto y df a gl. Resuelto el mismo día: Fernando eligió pasar a la estable actual (ver MENUS-2741). (2) El recorrido en la aplicación que cierra Q01. (3) El contenido de los seis videos, que no se pudo ver desde esta sesión.
 
 ### Videos de correlación, ANOVA y t independiente — Claude — 2026-10-06
 

@@ -17,7 +17,7 @@ La frase identifica la comparación de procrastinación entre quienes trabajan y
 
 ## Cursivas, decimales y valor de *p*
 
-APA 7 diferencia dos familias de símbolos. Los estadísticos que se escriben con letras latinas van en cursiva, como *M*, *DE*, *N*, *n*, *t*, *F*, *r*, *d*, *V*, *p*. Los símbolos griegos no llevan cursiva. η² y χ² se escriben en redonda, tal como los usaron los capítulos anteriores. Revisá ese formato en el párrafo y en las tablas.
+APA 7 diferencia dos familias de símbolos. Los estadísticos que se escriben con letras latinas van en cursiva, como *M*, *DE*, *N*, *n*, *t*, *F*, *r*, *d*, *V*, *p*. Los símbolos griegos no llevan cursiva. η² y χ² se escriben en redonda, tal como los usaron los capítulos anteriores. Revisá ese formato en el párrafo y en las tablas. Si copiás los descriptivos de jamovi, cambiá el rótulo **DT** por *DE*.
 
 En este libro usamos también estas convenciones.
 

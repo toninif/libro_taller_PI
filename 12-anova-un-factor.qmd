@@ -15,11 +15,11 @@ ANOVA evita hacer muchas t entre pares. Con tres grupos hay tres comparaciones p
 
 ## Paso a paso en jamovi
 
-Abrí `Análisis → ANOVA → ANOVA de Un Factor`. Pasá `procrastinacion` a **Variables Dependientes** y `turno` a **Agrupar Variable**. En **Estadísticas Adicionales**, pedí **Tabla de descriptivas** y **Gráficas descriptivas** para ver los grupos antes del test.
+Abrí `Análisis → ANOVA → ANOVA de Un Factor`. Pasá `procrastinacion` a **Variables Dependientes** y `turno` a **Variables de agrupación**. En **Estadísticas Adicionales**, pedí **Tabla de descriptivas** y **Gráficas descriptivas** para ver los grupos antes del test.
 
-En **Comprobaciones de Supuestos**, tildá **Prueba de Normalidad**, **Gráfica Q-Q** y **Prueba de homogeneidad** (Levene). En **Varianzas**, para reproducir el ANOVA clásico del ejemplo, marcá **Asumir iguales (Fisher)**; Welch aparece seleccionado por defecto. En **Pruebas Post-Hoc**, elegí **Tukey (varianzas iguales)**. Este panel ya toma el factor de **Agrupar Variable**, no pide volver a agregar `turno`. Si usás Welch por varianzas desiguales, la alternativa es **Games-Howell (varianzas diferentes)**.
+En **Comprobaciones de Supuestos**, tildá **Prueba de Normalidad**, **Gráfica Q-Q** y **Prueba de homogeneidad** (Levene). En **Varianzas**, para reproducir el ANOVA clásico del ejemplo, marcá **Asumir iguales (Fisher)**; Welch aparece seleccionado por defecto. En **Pruebas Post-Hoc**, elegí **Tukey (varianzas iguales)**. Este panel ya toma el factor de **Variables de agrupación**, no pide volver a agregar `turno`. Si usás Welch por varianzas desiguales, la alternativa es **Games-Howell (varianzas diferentes)**.
 
-El panel simplificado no ofrece eta cuadrado. Para obtener η² del ANOVA clásico, abrí también `Análisis → ANOVA → ANOVA`, colocá `procrastinacion` en **Variable Dependiente** y `turno` en **Factores Fijos**, y marcá **η²** en **Magnitud del efecto**. Con este único factor, el *F* coincide con el de Fisher del panel anterior. Esta ruta adicional permite reproducir el tamaño de efecto del reporte.
+El panel simplificado no ofrece eta cuadrado. Para obtener η² del ANOVA clásico, abrí también `Análisis → ANOVA → ANOVA`, colocá `procrastinacion` en **Variable Dependiente** y `turno` en **Factores Fijos**, y marcá **η²** en **Tamaño del efecto**. Con este único factor, el *F* coincide con el de Fisher del panel anterior. Esta ruta adicional permite reproducir el tamaño de efecto del reporte.
 
 Primero interpretá la prueba global y después examiná las comparaciones entre pares que correspondan. Mantené las comparaciones previstas en el plan y el ajuste adecuado, aunque algún par parezca más distinto a simple vista.
 

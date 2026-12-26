@@ -31,7 +31,7 @@ Los capítulos de análisis 10–14 mantienen siempre este orden:
 7. Ejercicios de autochequeo.
 8. Recursos para el trabajo, cuando hagan falta.
 
-Cada ruta de jamovi se escribe con las etiquetas de la interfaz en español, por ejemplo: `Análisis → Pruebas t → Prueba t para Muestras Independientes`. No agregar la etiqueta inglesa entre paréntesis. No usar capturas salvo que una interfaz no pueda explicarse de forma clara con texto. Antes de publicar, verificar las rutas en la versión de jamovi declarada en el capítulo.
+El libro sigue la interfaz de jamovi 2.7.41, la versión estable (*solid*) en diciembre de 2026. Cada ruta de jamovi se escribe con las etiquetas de la interfaz en español, por ejemplo: `Análisis → Pruebas t → Prueba t para Muestras Independientes`. No agregar la etiqueta inglesa entre paréntesis. No usar capturas salvo que una interfaz no pueda explicarse de forma clara con texto. Antes de publicar, verificar las rutas en esa versión. Si se cambia de versión, actualizar también el capítulo 05, el apéndice 5 con su tabla de nombres anteriores y el glosario.
 
 ## Ejemplos, términos y recursos
 
