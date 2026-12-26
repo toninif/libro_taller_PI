@@ -46,7 +46,7 @@ Descargá el [árbol de decisión para análisis básicos](plantillas/arbol-de-d
 
 ## Un recorrido con el caso del libro
 
-Tomemos la encuesta de estudiantes. La variable `procrastinacion` es continua. Si preguntás si cambia entre `trabaja = sí` y `trabaja = no`, comparás dos grupos distintos con una t independiente. Si preguntás si cambia entre `turno = mañana`, `tarde` y `noche`, comparás tres grupos mediante ANOVA. El resultado es el mismo, pero la cantidad de grupos cambia la herramienta.
+Tomemos la encuesta de estudiantes. La variable `procrastinacion` es continua. Si preguntás si cambia entre `trabaja = sí` y `trabaja = no`, comparás dos grupos distintos con una t independiente. Si preguntás si cambia entre `turno = mañana`, `tarde` y `noche`, comparás tres grupos mediante ANOVA. La variable de resultado es la misma, pero la cantidad de grupos cambia la herramienta.
 
 Si, en cambio, preguntás si `horas_estudio` se relaciona con `procrastinacion`, cada estudiante aporta dos cantidades. La herramienta es una correlación. Y si querés saber si `trabaja` se asocia con `aprobo_parcial`, ambas variables son categorías. Armás una tabla de contingencia (contingency table) y usás chi-cuadrado.
 
@@ -56,7 +56,9 @@ Una misma base permite responder varias preguntas. En tu proyecto vas a seguir l
 
 El árbol enumera herramientas con nombres distintos, y eso puede dar la impresión de que cada análisis es un aparato separado con sus propias reglas. No lo es. Todos responden la misma pregunta de base: **¿el valor de una variable cambia según el valor de otra?** Cambia la forma de la variable que usás para explicar, no la pregunta.
 
-Pensalo con dos análisis que parecen muy distintos. La t de muestras independientes pregunta si la media de `procrastinacion` cambia entre dos categorías, quienes trabajan y quienes no. La correlación pregunta si `procrastinacion` cambia a medida que suben las `horas_estudio`. En los dos casos hay una variable de resultado y otra que la explica; lo único que cambia es que la explicativa es una categoría de dos niveles en un caso y una cantidad continua en el otro. De hecho, si codificás el grupo como 0 y 1 y corrés una correlación, obtenés la misma información que la t: no son dos mundos, son la misma idea vista desde dos entradas. La ANOVA extiende eso a una explicativa con tres o más categorías, y todas descomponen lo mismo: cuánta de la variación del resultado acompaña a la variable explicativa y cuánta queda sin explicar.
+Pensalo con dos análisis que parecen muy distintos. La t de muestras independientes pregunta si la media de `procrastinacion` cambia entre dos categorías, quienes trabajan y quienes no. La correlación pregunta si `procrastinacion` cambia a medida que suben las `horas_estudio`. En los dos casos hay una variable de resultado y otra que la explica. Acá “explicar” nombra el papel de la variable en el análisis, no una causa. Lo único que cambia es que la explicativa es una categoría de dos niveles en un caso y una cantidad continua en el otro.
+
+Podés comprobarlo con los datos del libro. La t de Student que compara la procrastinación entre quienes trabajan y quienes no da *p* = .009 (@sec-dos-grupos). Si codificás el grupo como 0 y 1 y corrés una correlación de Pearson, obtenés *r* = .31 con el mismo valor *p*. Es la misma idea vista desde dos entradas. La ANOVA extiende eso a una explicativa con tres o más categorías. En todos los casos la pregunta es cuánta de la variación del resultado acompaña a la variable explicativa y cuánta queda sin explicar. La t de una muestra y la pareada son la versión más simple, porque comparan un solo promedio (el de la variable o el de las diferencias) con un valor fijo.
 
 Chi-cuadrado queda un paso al costado, porque compara frecuencias en lugar de promedios, pero comparte la pregunta de fondo: ¿estas dos variables se mueven de forma independiente o no? En estadística esta unidad se formaliza bajo la idea de un modelo lineal general, que excede el alcance del libro. Para tu trabajo alcanza con quedarte con la intuición: elegís una herramienta u otra por la forma de tus variables y por cómo vas a interpretar el resultado, no porque sean teorías rivales. Por eso el árbol no te pide adivinar un test, sino definir bien tu resultado y tu variable explicativa; con eso, el análisis casi se elige solo.
 
@@ -64,13 +66,13 @@ Chi-cuadrado queda un paso al costado, porque compara frecuencias en lugar de pr
 
 **Convertir números en grupos por costumbre.** Dividir `horas_estudio` en “pocas” y “muchas” horas para hacer una t puede hacerte perder información. Si la pregunta es por la relación entre horas y procrastinación, empezá por correlación.
 
-**Usar correlación para comparar categorías.** Codificar `trabaja` como 0 y 1 no transforma una comparación de grupos en una pregunta de relación continua. El código es una etiqueta conveniente, no una escala.
+**Usar correlación para comparar categorías.** Como viste recién, con `trabaja` codificada como 0 y 1 la cuenta llega al mismo valor *p*. Lo que se pierde es la lectura, porque *r* no dice cuántos puntos separan a los grupos. Si tu pregunta compara dos grupos, informala como comparación, con sus medias y la diferencia. Con tres categorías o más, como `turno`, los códigos son etiquetas y esa correlación no tiene sentido.
 
-**Elegir según el resultado deseado.** No probás t, ANOVA y correlación para quedarte con el `p` que te gusta. La pregunta y el plan indican el análisis antes de mirar el resultado.
+**Elegir según el resultado deseado.** No probás t, ANOVA y correlación para quedarte con el *p* que te gusta. La pregunta y el plan indican el análisis antes de mirar el resultado.
 
 ## Antes de hacer clic
 
-Elegido el análisis, todavía faltan dos pasos. Primero, revisá que los casos sean los que querés analizar y que los datos faltantes estén declarados. Segundo, consultá los supuestos del capítulo siguiente. Un análisis correcto para la pregunta puede requerir una alternativa si los datos no cumplen ciertas condiciones.
+Elegido el análisis, todavía faltan dos pasos. Primero, revisá que los casos sean los que querés analizar y que los datos faltantes estén declarados. Segundo, consultá los supuestos del @sec-supuestos. Un análisis correcto para la pregunta puede requerir una alternativa si los datos no cumplen ciertas condiciones.
 
 Dejá escrita la justificación en tu plan. Podés empezar con “Para responder mi pregunta voy a usar ___ porque mi resultado es ___ y mi otra variable es ___”. Si te cuesta completarla, revisá las definiciones antes de abrir el análisis.
 

@@ -30,7 +30,7 @@ Podés ver cómo se hace la **t de muestras independientes** (versión paramétr
 
 {{< video https://youtu.be/Jr79Ii70q9o aspect-ratio="16x9" >}}
 
-Si no se cumplen los supuestos del @sec-supuestos (por ejemplo, la normalidad con grupos pequeños o una variable ordinal), la alternativa es la **versión no paramétrica** (U de Mann-Whitney), que se pide desde el mismo menú. Este video muestra cómo ejecutarla e interpretarla:
+Cuando lo que preocupa es la homogeneidad de varianzas, la alternativa es Welch. Si el problema está en la distribución (por ejemplo, grupos pequeños con una asimetría marcada) o la variable es ordinal, podés usar la **versión no paramétrica**, la U de Mann-Whitney, que se tilda en **Pruebas** dentro del mismo panel. Compara distribuciones y no medias, como se explica en el @sec-supuestos. Este video muestra cómo ejecutarla e interpretarla:
 
 {{< video https://youtu.be/s71cnGltRaw aspect-ratio="16x9" >}}
 
@@ -38,7 +38,7 @@ Si no se cumplen los supuestos del @sec-supuestos (por ejemplo, la normalidad co
 
 ### Procrastinación según la situación laboral
 
-Con la base `encuesta-estudiantes-limpia` (@sec-jamovi), 36 estudiantes trabajan y 34 no; dos casos quedan fuera por tener `trabaja` sin declarar. El resumen que ya habías bosquejado en el @sec-describir queda así:
+Con la base `encuesta-estudiantes-limpia` (@sec-jamovi), 36 estudiantes trabajan y 34 no; dos casos quedan fuera porque tienen `trabaja` como dato faltante. El resumen que ya habías bosquejado en el @sec-describir queda así:
 
 | Grupo | *n* | *M* | *DE* |
 |---|---|---|---|
@@ -60,7 +60,9 @@ La diferencia promedio es de 2.58 puntos (después menos antes), con *t*(31) = 7
 
 ## Leer el gráfico
 
-Para la t independiente, el gráfico es el boxplot de `procrastinacion` partido por `trabaja`: en **Exploración → Descriptivas**, poné `procrastinacion` en **Variables**, `trabaja` en **Separa por** y activá **Diagrama de caja**. Verás dos cajas lado a lado. Cuando lo corrés, compará la altura de las dos medianas y cuánto se solapan las cajas: un solapamiento chico acompaña la diferencia significativa del ejemplo; uno grande pediría cautela. Para la t pareada, el gráfico informativo es la distribución de las diferencias (post menos pre): interesa si se corren hacia el lado de la mejora y si algún caso va a contramano. El @sec-pensar-graficos explica por qué la posición sobre un eje común hace legible esta comparación.
+Para la t independiente, el gráfico es el boxplot de `procrastinacion` partido por `trabaja`: en **Exploración → Descriptivas**, poné `procrastinacion` en **Variables**, `trabaja` en **Separa por** y activá **Diagrama de caja**. Verás dos cajas lado a lado. Cuando lo corrés, compará la altura de las dos medianas y cuánto se solapan las cajas. En el ejemplo, la mediana de quienes trabajan está algo más de dos puntos por encima, pero las cajas se superponen bastante. Las dos cosas son ciertas a la vez. Los promedios difieren y, al mismo tiempo, muchos estudiantes de un grupo tienen puntajes parecidos a los del otro.
+
+Para la t pareada, el gráfico informativo es la distribución de las diferencias (post menos pre). Creá esa variable con **Calcular** (@sec-preparar) y pedí su histograma en **Descriptivas**. Interesa si las diferencias se corren hacia el lado de la mejora y si algún caso va a contramano. En el ejemplo, dos estudiantes bajaron su puntaje. El @sec-pensar-graficos explica por qué la posición sobre un eje común hace legible esta comparación.
 
 ![Dos diseños, dos gráficos. Los boxplots comparan la procrastinación de grupos independientes; los puntos muestran las diferencias de organización de cada participante, calculadas como después menos antes. La línea naranja marca la diferencia media y la línea punteada indica ausencia de cambio.](figuras/11-dos-grupos.svg){#fig-dos-grupos}
 

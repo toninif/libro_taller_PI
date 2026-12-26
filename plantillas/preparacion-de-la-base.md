@@ -1,6 +1,6 @@
 # Registro de preparación de la base
 
-Guardá esta planilla en `documentos/` y completala mientras preparás la base en jamovi (@sec-preparar). Sirve para dejar por escrito cada decisión, de modo que otra persona (o vos mismo, más adelante) pueda reconstruir cómo se pasó de la base original a la base de trabajo. La regla de fondo: se agregan columnas y decisiones, nunca se borra ni se sobrescribe lo que llegó del instrumento.
+Guardá esta planilla en `documentos/` y completala mientras preparás la base en jamovi, siguiendo el capítulo «Preparar la base». Sirve para dejar por escrito cada decisión, de modo que otra persona (o vos mismo, más adelante) pueda reconstruir cómo se pasó de la base original a la base de trabajo. La regla de fondo: se agregan columnas y decisiones, nunca se borra ni se sobrescribe lo que llegó del instrumento.
 
 ## Archivos
 

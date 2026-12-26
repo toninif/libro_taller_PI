@@ -11,7 +11,7 @@ Usás chi-cuadrado de independencia cuando tenés dos variables categóricas y c
 
 La unidad de análisis sigue siendo la persona, no la celda. Cada estudiante aparece una vez y aporta una categoría en cada variable. Si las mismas personas aparecen repetidas, si una respuesta puede entrar en varias categorías o si tu resultado es continuo, este no es el análisis correcto. Volvé al @sec-arbol antes de abrir el menú.
 
-El test compara los conteos observados con los conteos que esperarías si las variables fueran independientes. Si quienes trabajan y quienes no trabajaran aprobaran en proporciones parecidas, las frecuencias esperadas se parecen a las observadas. Si se alejan más de lo esperable por azar, χ² aumenta y el valor *p* baja.
+El test compara los conteos observados con los conteos que esperarías si las variables fueran independientes. Si quienes trabajan y quienes no trabajan aprobaron en proporciones parecidas, las frecuencias esperadas se parecen a las observadas. Si se alejan más de lo esperable por azar, χ² aumenta y el valor *p* baja.
 
 ## Paso a paso en jamovi
 
@@ -32,23 +32,23 @@ En `encuesta-estudiantes-limpia` (@sec-jamovi), dos casos no tienen `trabaja` po
 | Trabaja | 18 | 18 | 36 | 50.0 % |
 :::
 
-Las frecuencias esperadas van de 14.57 a 20.57; todas superan ampliamente cinco. La prueba de independencia da χ²(1) = 1.54, *p* = .214, con V de Cramer = .15. En estos datos hay una diferencia descriptiva de porcentajes, pero no evidencia suficiente para concluir que situación laboral y aprobación estén asociadas.
+Las frecuencias esperadas van de 14.57 a 20.57; todas superan ampliamente cinco. La prueba de independencia da χ²(1) = 1.54, *p* = .214, con *V* de Cramér = .15. En estos datos hay una diferencia descriptiva de porcentajes, pero no evidencia suficiente para concluir que situación laboral y aprobación estén asociadas.
 
 ![Frecuencias esperadas para las cuatro celdas de la tabla. La línea punteada marca la referencia de cinco casos; todas las barras quedan claramente por encima.](figuras/14-frecuencias-esperadas.svg){#fig-frecuencias-esperadas}
 
 Con esta muestra y esta tabla, no hay evidencia concluyente de asociación. Eso no demuestra que “trabajar no influye” ni permite descartar todas las asociaciones posibles. Además, el diseño de la encuesta no permite atribuir efectos causales al trabajo.
 
-V de Cramer resume el tamaño de la asociación y, en una tabla 2 × 2, coincide numéricamente con Phi. Un V = .15 es pequeño en términos descriptivos, pero la importancia práctica siempre depende de la pregunta, las consecuencias y la precisión disponible; no de una etiqueta automática.
+La *V* de Cramér resume el tamaño de la asociación y, en una tabla 2 × 2, coincide numéricamente con Phi. Un valor *V* = .15 es pequeño en términos descriptivos, pero la importancia práctica siempre depende de la pregunta, las consecuencias y la precisión disponible; no de una etiqueta automática.
 
 ## Leer el gráfico
 
-Para dos variables categóricas, el gráfico es un **gráfico de barras agrupadas**, no una torta. Pedilo en **Frecuencias → Muestras Independientes**, dentro de **Tramas**: activá **Trama de Barra**, poné los porcentajes en el eje y elegí **Al lado** para mostrar las barras de cada grupo una junto a la otra. Cuando lo corrés, compará la altura de la barra de "aprobó" entre quienes trabajan y quienes no; esa diferencia de alturas es la misma que leés en los porcentajes por fila. La torta obligaría a comparar porciones y, con eso, escondería una diferencia de casi quince puntos que en barras se ve de inmediato; el @sec-pensar-graficos desarrolla por qué.
+Para dos variables categóricas, el gráfico es un **gráfico de barras agrupadas**, no una torta. Pedilo en **Frecuencias → Muestras Independientes**, dentro de **Tramas**: activá **Trama de Barra** y elegí **Al lado** para mostrar las barras de cada grupo una junto a la otra. En **Eje Y**, marcá **Porcentajes** y cambiá la opción a **de filas**. La que aparece por defecto, **del total**, calcula el porcentaje sobre los 70 casos y no dentro de cada grupo. Cuando lo corrés, compará la altura de la barra de "aprobó" entre quienes trabajan y quienes no; esa diferencia de alturas es la misma que leés en los porcentajes por fila. La torta obligaría a comparar porciones y, con eso, escondería una diferencia de casi quince puntos que en barras se ve de inmediato; el @sec-pensar-graficos desarrolla por qué.
 
 ![Porcentaje de aprobación dentro de cada grupo laboral. Las barras agrupadas permiten comparar sobre el mismo eje a quienes aprobaron y no aprobaron.](figuras/14-barras-agrupadas.svg){#fig-barras-aprobacion}
 
 ## Cómo leer el output e informarlo en APA
 
-> La situación laboral no se asoció de manera concluyente con la aprobación del parcial, χ²(1, *N* = 70) = 1.54, *p* = .214, V = .15. Aprobó el 64.7 % de quienes no trabajaban y el 50.0 % de quienes trabajaban.
+> La situación laboral no se asoció de manera concluyente con la aprobación del parcial, χ²(1, *N* = 70) = 1.54, *p* = .214, *V* = .15. Aprobó el 64.7 % de quienes no trabajaban y el 50.0 % de quienes trabajaban.
 
 Nombrar los porcentajes evita que un χ² sin dirección quede abstracto. Informar *N* deja claro que dos casos con información laboral faltante no entraron en esta comparación. “No significativo” describe la evidencia de esta muestra, no una verdad definitiva sobre la población.
 

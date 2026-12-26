@@ -230,17 +230,17 @@ barplot(small_counts, names.arg = LETTERS[1:4], col = c(sky, blue, yellow, orang
 dev.off()
 
 open_svg("17-ejes-honestos.svg", 9.2, 4.4)
-par(mfrow = c(1, 2), mar = c(4.1, 4.2, 2.8, 1))
+par(mfrow = c(1, 2), mar = c(3, 4.2, 2.8, 1), oma = c(1.6, 0, 0, 0))
 panel_style()
 comparison <- c(64.7, 50.0)
 barplot(comparison, names.arg = c("No trabaja", "Trabaja"),
         col = c(sky, orange), border = NA, ylim = c(0, 70),
         main = "Eje desde cero", ylab = "Porcentaje que aprob\u00f3")
 barplot(comparison, names.arg = c("No trabaja", "Trabaja"),
-        col = c(sky, orange), border = NA, ylim = c(45, 70),
+        col = c(sky, orange), border = NA, ylim = c(45, 70), xpd = FALSE,
         main = "Eje truncado", ylab = "Porcentaje que aprob\u00f3")
 mtext("Los mismos valores parecen mucho m\u00e1s distintos cuando el eje se corta",
-      side = 1, outer = TRUE, line = -0.2, col = muted, cex = 0.86)
+      side = 1, outer = TRUE, line = 0.2, col = muted, cex = 0.86)
 dev.off()
 
 cat("Graficos generados en figuras/\n")

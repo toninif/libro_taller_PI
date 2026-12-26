@@ -17,13 +17,13 @@ La frase identifica la comparación de procrastinación entre quienes trabajan y
 
 ## Cursivas, decimales y valor de *p*
 
-APA 7 diferencia dos familias de símbolos. Los estadísticos que se escriben con letras latinas van en cursiva, como *M*, *DE*, *N*, *n*, *t*, *F*, *r*, *d*, *p*. Los símbolos griegos no llevan cursiva. η² y χ² se escriben en redonda, tal como los usaron los capítulos anteriores. Revisá ese formato en el párrafo y en las tablas.
+APA 7 diferencia dos familias de símbolos. Los estadísticos que se escriben con letras latinas van en cursiva, como *M*, *DE*, *N*, *n*, *t*, *F*, *r*, *d*, *V*, *p*. Los símbolos griegos no llevan cursiva. η² y χ² se escriben en redonda, tal como los usaron los capítulos anteriores. Revisá ese formato en el párrafo y en las tablas.
 
 En este libro usamos también estas convenciones.
 
-- Los descriptivos y los tamaños de efecto se informan con dos decimales.
+- Los descriptivos, los estadísticos de prueba y los tamaños de efecto se informan con dos decimales.
 - El valor de *p* se informa exacto, con tres decimales (*p* = .009), salvo que sea menor a .001. En ese caso se escribe "*p* < .001" y no un número redondeado a cero.
-- Ninguna cifra lleva un cero a la izquierda del punto en valores que no pueden superar 1 (se escribe *p* = .415, no *p* = 0.415).
+- Los valores que no pueden superar 1 se escriben sin cero a la izquierda del punto (*p* = .415, no *p* = 0.415). Pasa lo mismo con *r*, η² y *V*. En cambio, *d* puede superar 1 y sí lleva el cero.
 
 ## Modelos para escribir el resultado
 
@@ -37,7 +37,7 @@ Cada capítulo de la Parte II te dejó un párrafo modelo con esta misma anatom�
 | Correlación | @sec-correlacion |
 | Chi-cuadrado de independencia | @sec-chi |
 
-Retomá las cuatro preguntas de la sección anterior y respondelas con el estadístico que corresponda a tu proyecto. Las [frases con huecos](plantillas/frases-de-reporte-apa.md) reúnen los seis modelos en un documento que podés consultar mientras escribís.
+Retomá las cuatro preguntas con las que empieza este capítulo y respondelas con el estadístico que corresponda a tu proyecto. Las [frases con huecos](plantillas/frases-de-reporte-apa.md) reúnen los seis modelos en un documento que podés consultar mientras escribís.
 
 Cuando el resultado global tiene comparaciones posteriores, como Tukey después de un ANOVA significativo, informá primero el resultado global y después los pares. En el ejemplo del @sec-anova, el párrafo indica entre qué turnos se observaron diferencias y en qué dirección.
 
@@ -60,7 +60,7 @@ Lo que jamovi no pone y vos tenés que agregar:
 | Trabaja | 36 | 34.24 | 3.70 |
 | No trabaja | 34 | 31.49 | 4.79 |
 
-*Nota.* Dos casos con `trabaja` sin declarar quedaron fuera de la tabla.
+*Nota.* Dos casos con `trabaja` como dato faltante quedaron fuera de la tabla.
 
 Mantené el mismo criterio de redondeo en el texto y en las tablas. Si el párrafo dice *M* = 34.24, la tabla no puede decir 34.2.
 
@@ -70,7 +70,7 @@ Mantené el mismo criterio de redondeo en el texto y en las tablas. Si el párra
 - Omitir el tamaño de efecto porque "ya está el *p*". El *p* dice si hay evidencia de una diferencia, no cuán grande es. Los dos números responden preguntas distintas.
 - Poner η² o χ² en cursiva, o dejar *M*, *DE* o *p* en redonda.
 - Redondear un *p* muy chico a "*p* = .000". En el informe se escribe "*p* < .001".
-- Informar un χ² o una *r* sin el *N* o los grados de libertad entre paréntesis. El lector no puede evaluar la prueba sin saber sobre cuántos casos se calculó.
+- Informar un χ² o un *r* sin el *N* o los grados de libertad entre paréntesis. El lector no puede evaluar la prueba sin saber sobre cuántos casos se calculó.
 - Convertir "se relacionó" o "no se asoció de manera concluyente" en "causó" o "demostró que no hay relación", algo que el @sec-correlacion y el @sec-chi ya advirtieron cada uno para su análisis.
 
 ## En tu proyecto

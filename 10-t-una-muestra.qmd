@@ -33,13 +33,13 @@ La comparación da *t*(71) = 0.82, *p* = .415, con una diferencia de apenas 0.39
 
 Acá el gráfico que acompaña el análisis es la **Gráfica Q-Q** de `organizacion`, junto con su histograma. El Q-Q lo pedís en **Comprobaciones de Supuestos**; el histograma, en **Exploración → Descriptivas → Tramas**. Sirven para decidir si la comparación de la media con el valor de referencia se apoya en una distribución razonable.
 
-Cuando los corrés, en el histograma mirá si la forma es una campana más o menos centrada y sin dos picos, y dónde cae el valor de referencia 24 respecto del grueso de los casos. En el Q-Q, mirá si los puntos siguen la diagonal; un despegue marcado en las puntas te avisa de asimetría o extremos antes de confiar en la *t*. El @sec-pensar-graficos ordena esta forma de leer.
+Cuando los corrés, en el histograma mirá si la forma es una campana más o menos centrada y sin dos picos, y dónde cae el valor de referencia 24 respecto del grueso de los casos. En el Q-Q, mirá si los puntos siguen la diagonal; un despegue marcado en las puntas te avisa de asimetría o extremos antes de confiar en la *t*. En este ejemplo las puntas se despegan hacia lados opuestos, porque los puntajes se alejan del centro menos que en una normal. No hay asimetría ni valores extremos y son 72 casos, así que la comparación de la media sigue siendo razonable. El @sec-pensar-graficos ordena esta forma de leer.
 
 ![Distribución de organización en la muestra. El histograma sitúa el valor de referencia 24 y el gráfico Q-Q compara los valores observados con los que se esperarían bajo una distribución normal.](figuras/10-normalidad-una-muestra.svg){#fig-normalidad-una-muestra}
 
 ## Cómo leer el output e informarlo en APA
 
-> El puntaje promedio de organización de la muestra (*M* = 24.39, *DE* = 4.04) no difirió significativamente del punto medio teórico de la escala, *t*(71) = 0.82, *p* = .415, IC 95 % [23.44, 25.34], *d* = 0.10.
+> El puntaje promedio de organización de la muestra (*M* = 24.39, *DE* = 4.04) no difirió significativamente del punto medio teórico de la escala, *t*(71) = 0.82, *p* = .415, IC 95 % de la media [23.44, 25.34], *d* = 0.10.
 
 Informá también los resultados no significativos con su estimación, *t*, *p* e intervalo. El intervalo de confianza (confidence interval) muestra un rango de valores de la media poblacional compatibles con los datos y los supuestos del análisis. Acá va de 23.44 a 25.34 e incluye el valor de referencia. El 95 % describe la cobertura del procedimiento al repetir el muestreo, no una probabilidad asignada a la media dentro de este intervalo particular. Reportar el intervalo permite evaluar la precisión de la estimación.
 

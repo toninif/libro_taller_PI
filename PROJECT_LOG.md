@@ -109,11 +109,11 @@ Hacer tres pasadas separadas: exactitud estadística/jamovi, continuidad didáct
 | C01 | Alta | Completar presentación y ruta de lectura | `index.qmd` | P00 | HECHO — revisado por Claude — 2026-09-04 |
 | C02 | Alta | Completar capítulo 01 | `01-de-la-pregunta-al-analisis.qmd` | P00 | HECHO — revisado por Codex — 2026-09-04 |
 | C03 | Alta | Completar capítulos 03–04 y diccionario descargable | `03-*`, `04-*`, `plantillas/` | P01 | HECHO — revisado por Claude — 2026-09-04 |
-| C04 | Alta | Completar capítulos 05–07 | `05-*`, `06-*`, `07-*` | P01 | EN REVISIÓN — Claude — correcciones de Codex aplicadas — 2026-09-04 |
+| C04 | Alta | Completar capítulos 05–07 | `05-*`, `06-*`, `07-*` | P01 | HECHO — revisión final de Claude — 2026-12-26 |
 | C05 | Alta | Completar capítulos 08–09 | `08-*`, `09-*` | P01, P02 | HECHO — Codex — 2026-09-04 |
 | D01 | Alta | Crear y documentar datasets y `.omv` | `datos/`, `plantillas/` y documentación | P01 | HECHO — Codex — 2026-09-04 |
-| A11 | Alta | Escribir capítulo 11 como capítulo modelo | `11-dos-grupos.qmd` | C05, D01 | EN REVISIÓN — Claude — orden de la t pareada corregido — 2026-09-04 |
-| A10 | Alta | Completar capítulo 10 | `10-t-una-muestra.qmd` | A11 | EN REVISIÓN — Claude — 2026-09-04 |
+| A11 | Alta | Escribir capítulo 11 como capítulo modelo | `11-dos-grupos.qmd` | C05, D01 | HECHO — revisión final de Claude — 2026-12-26 |
+| A10 | Alta | Completar capítulo 10 | `10-t-una-muestra.qmd` | A11 | HECHO — revisión final de Claude — 2026-12-26 |
 | A12 | Alta | Completar capítulo 12 | `12-anova-un-factor.qmd` | A11 | HECHO — revisado por Claude — 2026-09-04 |
 | A13 | Alta | Completar capítulo 13 | `13-correlacion.qmd` | A11 | HECHO — revisado por Claude — 2026-09-04 |
 | A14 | Alta | Completar capítulo 14 | `14-chi-cuadrado.qmd` | A11 | HECHO — revisado por Claude — 2026-09-04 |
@@ -121,7 +121,7 @@ Hacer tres pasadas separadas: exactitud estadística/jamovi, continuidad didáct
 | R01 | Media | Crear checklists, árbol y frases de reporte | `plantillas/` | C03, C05, A10–A14 | HECHO — revisado por Claude — 2026-09-04 |
 | C16 | Media | Completar caja de herramientas y corregir inventario | `16-*`, `plantillas/README.md` | R01 | HECHO — revisado por Claude — 2026-09-04 |
 | AP1 | Baja | Redactar o diferir formalmente el apéndice | `a1-para-ir-mas-lejos.qmd` | P00 | HECHO — diferido a una próxima edición con aviso visible — 2026-09-08 |
-| Q01 | Alta | Revisión estadística y verificación en jamovi | Capítulos 08–15 y archivos `.omv` | Contenido completo | EN REVISIÓN — Codex — 2026-09-08 — resultados verificados con jmv; falta comprobación interactiva |
+| Q01 | Alta | Revisión estadística y verificación en jamovi | Capítulos 08–15 y archivos `.omv` | Contenido completo | EN REVISIÓN — Claude — 2026-12-26 — resultados recalculados y etiquetas contrastadas con la traducción oficial. Falta el recorrido en la aplicación |
 | Q02 | Alta | Revisión didáctica, estilo y accesibilidad | Todo el libro | Contenido completo | HECHO — Claude — 2026-09-04 |
 | Q03 | Alta | QA final de enlaces, descargas, render y responsive | Todo el proyecto | Q01, Q02 | EN REVISIÓN — técnica y visual aprobadas — 2026-09-08; espera el cierre de Q01 por dependencia |
 | PUB | Alta | Aprobar versión y publicar | `_quarto.yml`, GitHub Pages | Q03 | EN CURSO — aprobado por Fernando — 2026-09-08 |
@@ -170,6 +170,24 @@ Fernando aprobó el 2026-09-10 orientar todo el recorrido al proyecto del estudi
 | 2026-09-12 | Enfoque bilingüe: glosar el término en inglés entre paréntesis en la primera aparición del término clave, sin repetir dentro del mismo capítulo (patrón del cap. 05); el glosario bilingüe (@sec-glosario) es el mapa maestro | Que el estudiante reconozca los términos de la interfaz de jamovi y de los papers sin recargar la lectura | Fernando |
 
 ## Registro de actividad
+
+### Revisión final del libro — Claude — 2026-12-26
+
+**REV-FINAL | EN REVISIÓN — Claude — 2026-12-26.** Pedido de Fernando. Lectura completa de la presentación, los 17 capítulos, los cinco apéndices, las plantillas y los README. Los cambios van en la rama `revision-final-libro` para que Fernando los apruebe. El apéndice `a1` no se toca acá y tiene su propia entrega.
+
+**Resultados.** Recalculados los seis ejemplos de 10 a 14 con SciPy y statsmodels desde `datos/`. Todos los números de los capítulos, las tablas, las frases APA y las figuras coinciden, incluidos los dos Levene, Tukey y las frecuencias esperadas.
+
+**Explicaciones que no coincidían con los datos.** En 11 se decía que las cajas se solapan poco, y en el ejemplo se superponen bastante aunque la diferencia sea significativa (07 daba la misma regla). En 12 se decía que los intervalos de tarde y noche se superponen mucho. En 09 la forma de "S" del Q-Q se atribuía a colas pesadas o asimetría, y la figura muestra colas livianas. En 03 la tabla de ejemplo usaba casos inventados con números de caso que existen en la base.
+
+**Contradicciones entre capítulos.** 08 decía que correlacionar con el grupo 0/1 equivale a la t y unas líneas después lo listaba como error (se comprobó con la base, *r* = .31 con el mismo *p*). El plan B de 02 y el de 11 no coincidían con 09. η² figuraba en cursiva en dos plantillas, contra lo que indica 15. 17 daba dos criterios distintos para la torta. El glosario decía que la interfaz está en inglés.
+
+**jamovi.** Las etiquetas del libro se contrastaron con los archivos de traducción que usa jamovi 2.7.30, la última versión 2.7 etiquetada en su repositorio público, y coinciden. Correcciones a partir del código fuente: el diagrama de dispersión no está en Descriptivas sino en la solapa Tramas, jmvplots viene incluido desde la versión 2.7, la paleta de los gráficos se elige en Preferencias y en 14 hay que marcar los porcentajes **de filas** (por defecto son del total).
+
+**Figura.** `17-ejes-honestos.svg` regenerada con R 4.3.3 porque las barras del eje truncado tapaban las etiquetas y no se veía el pie. Las demás figuras no cambian.
+
+**Validación.** `quarto render` completo exitoso con Quarto 1.9.37 (24 páginas), sin referencias cruzadas rotas, con enlaces locales y descargas comprobados y páginas revisadas en 1440 y 390 px. `git diff --check` sin errores.
+
+**Pendiente para Fernando.** (1) La versión estable actual de jamovi (2.7.41, octubre de 2026) cambió varias etiquetas en español: Tramas pasó a Gráficos, Trama de Barra a Gráfico de barras, Trama Q-Q a Gráfico Q-Q, Agrupar Variable a Variables de agrupación, Magnitud del efecto a Tamaño del efecto y df a gl. Falta decidir si el libro pasa de la 2.7.31 a la estable actual. (2) El recorrido en la aplicación que cierra Q01. (3) El contenido de los seis videos, que no se pudo ver desde esta sesión.
 
 ### Videos de correlación, ANOVA y t independiente — Claude — 2026-10-06
 
@@ -324,11 +342,11 @@ Estados de arranque en `PENDIENTE` a propósito: la asignación es trabajo previ
 
 | ID | Tanda | Trabajo y archivos | Punto(s) del brief | Dependencia | Estado |
 |---|---|---|---|---|---|
-| B1 | A — Visualización | Nuevo capítulo final "pensar gráficos" (archivo nuevo, p. ej. `17-pensar-graficos.qmd`, sumarlo a Parte III en `_quarto.yml`): gramática de gráficos, percepción y el caso de la torta, "no hagas esto" con su porqué, decisiones honestas y paletas accesibles, el gráfico como razonamiento, y sección de plugins jamovi (de fábrica + jmvplots + jjstatsplot). Secciones transversales de visualización con estructura fija (qué gráfico, cómo sacarlo en jamovi, cómo leerlo) en los capítulos de análisis y descriptivos (`07`, `09`, `10`–`14`); en `09-supuestos.qmd`, convertir el "ggplots" abstracto en Q-Q plot / gráfico de residuos concreto. Apéndice de paletas de colores accesibles | 6, 7, y paletas de 8 | — | EN REVISIÓN — Claude — 2026-09-12 |
-| B2 | B — Contenido conceptual | `08-arbol-de-decision.qmd`: aclarar que todos los análisis del libro son el mismo modelo (prueba t y correlación son, en el fondo, lo mismo). `13-correlacion.qmd`: integrar un juego / versión lúdica para interpretar correlaciones | 4, 5 | B1 (marco de visualización útil para 13) | EN REVISIÓN — Claude — 2026-09-12 |
-| B3 | C — Bilingüe + glosario | Enfoque bilingüe en todos los contenidos del libro (coherente con el criterio ES/EN ya aplicado en cap. 05). Apéndice glosario bilingüe: tabla de tres columnas — término (ES) · término (EN) · definición **solo en español** | 3, glosario de 8 | — | EN REVISIÓN — Claude — 2026-09-12 — glosario + bilingüe transversal aplicados (criterio aprobado por Fernando) |
-| B4 | D — Apéndices restantes | Guía rápida "qué análisis / qué gráfico según tipo y nivel de variable" (una carilla). Plantillas: diccionario de datos, preparación de la base, reporte de resultados (`plantillas/`). Apéndice de instalación de jamovi y módulos (jmvplots, jjstatsplot), desde Modules → jamovi library | 8 | B1, B3 | EN REVISIÓN — Claude — 2026-09-12 |
-| B5 | E — Diseño y presentación | Imagen más linda del proyecto. Emojis (o similar) en diseño/presentación | 1, 2 | resto | EN REVISIÓN — Claude — 2026-09-12 |
+| B1 | A — Visualización | Nuevo capítulo final "pensar gráficos" (archivo nuevo, p. ej. `17-pensar-graficos.qmd`, sumarlo a Parte III en `_quarto.yml`): gramática de gráficos, percepción y el caso de la torta, "no hagas esto" con su porqué, decisiones honestas y paletas accesibles, el gráfico como razonamiento, y sección de plugins jamovi (de fábrica + jmvplots + jjstatsplot). Secciones transversales de visualización con estructura fija (qué gráfico, cómo sacarlo en jamovi, cómo leerlo) en los capítulos de análisis y descriptivos (`07`, `09`, `10`–`14`); en `09-supuestos.qmd`, convertir el "ggplots" abstracto en Q-Q plot / gráfico de residuos concreto. Apéndice de paletas de colores accesibles | 6, 7, y paletas de 8 | — | HECHO — revisión final de Claude — 2026-12-26 |
+| B2 | B — Contenido conceptual | `08-arbol-de-decision.qmd`: aclarar que todos los análisis del libro son el mismo modelo (prueba t y correlación son, en el fondo, lo mismo). `13-correlacion.qmd`: integrar un juego / versión lúdica para interpretar correlaciones | 4, 5 | B1 (marco de visualización útil para 13) | HECHO — revisión final de Claude — 2026-12-26 |
+| B3 | C — Bilingüe + glosario | Enfoque bilingüe en todos los contenidos del libro (coherente con el criterio ES/EN ya aplicado en cap. 05). Apéndice glosario bilingüe: tabla de tres columnas — término (ES) · término (EN) · definición **solo en español** | 3, glosario de 8 | — | HECHO — revisión final de Claude — 2026-12-26 — criterio aprobado por Fernando el 2026-09-12 |
+| B4 | D — Apéndices restantes | Guía rápida "qué análisis / qué gráfico según tipo y nivel de variable" (una carilla). Plantillas: diccionario de datos, preparación de la base, reporte de resultados (`plantillas/`). Apéndice de instalación de jamovi y módulos (jmvplots, jjstatsplot), desde Modules → jamovi library | 8 | B1, B3 | HECHO — revisión final de Claude — 2026-12-26 |
+| B5 | E — Diseño y presentación | Imagen más linda del proyecto. Emojis (o similar) en diseño/presentación | 1, 2 | resto | HECHO — revisión final de Claude — 2026-12-26 |
 
 **Criterio transversal para todas las tandas:** `quarto render` sin errores al cerrar cada tanda; respetar `GUIA_EDITORIAL.md` (tono, vocabulario, rótulo "La idea en una línea"); no reabrir tareas de la primera edición sin hallazgo concreto; mantener el enfoque íntegro con jamovi y el nivel (no enseñar estadística, enseñar a razonar). El apéndice avanzado diferido (AP1) no se reactiva salvo pedido de Fernando.
 

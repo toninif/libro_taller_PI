@@ -8,6 +8,7 @@ Estos archivos contienen datos ficticios para practicar el recorrido del libro. 
 - `encuesta-estudiantes-limpia.csv`: versión de control en CSV; declara los faltantes como vacíos e incluye `trabaja` calculada con el criterio de 10 o más horas semanales.
 - `taller-organizacion-prepost.csv`: 32 casos con puntajes antes y después de un taller, para la t pareada.
 - `generar_datasets.R`: script con semilla fija que regenera los tres CSV y los `.omv` de `plantillas/`.
+- `generar_graficos.R`: regenera las figuras de `figuras/` a partir de las bases. Solo necesita R base.
 
 ## Patrones pedagógicos previstos
 
