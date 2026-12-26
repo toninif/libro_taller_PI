@@ -9,7 +9,7 @@ ANOVA de un factor compara el promedio de una variable continua entre tres o má
 
 Usás ANOVA de un factor cuando una variable categórica forma tres o más grupos independientes y querés comparar su resultado continuo. En este libro, `turno` tiene las categorías mañana, tarde y noche, y `procrastinacion` es un puntaje continuo. Queremos saber si el promedio de procrastinación difiere entre turnos.
 
-Si solo tenés dos grupos, la herramienta más directa es la t de muestras independientes del @sec-dos-grupos. Si son las mismas personas medidas tres veces, necesitás un análisis de medidas repetidas, que queda fuera de esta edición. Y si el resultado es categórico, volvé al árbol para revisar si necesitás chi-cuadrado.
+Si solo tenés dos grupos, la herramienta más directa es la t de muestras independientes del @sec-dos-grupos. Si son las mismas personas medidas tres veces, necesitás un ANOVA de medidas repetidas (@sec-mas-lejos). Y si el resultado es categórico, volvé al árbol para revisar si necesitás chi-cuadrado.
 
 ANOVA evita hacer muchas t entre pares. Con tres grupos hay tres comparaciones posibles; con cuatro, seis. Cuantas más pruebas hagas, más fácil es encontrar una diferencia “significativa” por azar. ANOVA hace primero una prueba global para evaluar si hay evidencia de que no todos los promedios son iguales.
 

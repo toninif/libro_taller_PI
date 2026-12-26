@@ -49,7 +49,7 @@ La frase incluye dirección, tamaño de la relación, grados de libertad, *p* e 
 
 ### Correlación no es predicción ni causalidad
 
-Una correlación de dos variables no ajusta otras explicaciones ni produce una predicción individual confiable. Para eso harían falta preguntas y modelos distintos, como regresión con covariables, que no forman parte del núcleo de este libro. Al escribir, indicá que las variables *se relacionan*, *se asocian* o *varían juntas*; no digas que una “produce”, “explica” o “determina” la otra.
+Una correlación de dos variables no ajusta otras explicaciones ni produce una predicción individual confiable. Para eso harían falta preguntas y modelos distintos, como la regresión con varios predictores, que no forma parte del núcleo del libro y se presenta en el @sec-mas-lejos. Al escribir, indicá que las variables *se relacionan*, *se asocian* o *varían juntas*; no digas que una “produce”, “explica” o “determina” la otra.
 
 ## Un juego para interpretar correlaciones
 

@@ -205,6 +205,33 @@ panel_style()
 draw_expected("Todas las frecuencias esperadas superan 5")
 dev.off()
 
+# Apendice A: medias marginales del ANOVA factorial, con el error comun del modelo.
+open_svg("a1-anova-factorial.svg", 7.5, 5.2)
+par(mar = c(4.5, 4.5, 2.8, 1))
+panel_style()
+valid <- !is.na(work)
+shift <- factor(main$turno[valid], levels = turn_order)
+job <- factor(work[valid], levels = c("No trabaja", "Trabaja"))
+score <- main$procrastinacion[valid]
+fit <- lm(score ~ shift * job)
+cell_means <- tapply(score, list(shift, job), mean)
+cell_ci <- qt(0.975, df.residual(fit)) * summary(fit)$sigma / sqrt(table(shift, job))
+job_col <- c(blue, orange)
+plot(NA, xlim = c(0.7, 3.3), ylim = range(cell_means - cell_ci, cell_means + cell_ci),
+     xaxt = "n", main = "Turno y situaci\u00f3n laboral", xlab = "Turno",
+     ylab = "Procrastinaci\u00f3n")
+axis(1, at = 1:3, labels = turn_labels)
+for (k in 1:2) {
+  x <- 1:3 + c(-0.05, 0.05)[k]
+  arrows(x, cell_means[, k] - cell_ci[, k], x, cell_means[, k] + cell_ci[, k],
+         angle = 90, code = 3, length = 0.06, col = job_col[k], lwd = 1.8)
+  lines(x, cell_means[, k], col = job_col[k], lwd = 1.8, lty = k)
+  points(x, cell_means[, k], pch = c(19, 17)[k], col = job_col[k], cex = 1.3)
+}
+legend("bottomright", legend = levels(job), col = job_col, pch = c(19, 17),
+       lty = 1:2, lwd = 1.8, bty = "n", text.col = ink, cex = 0.9)
+dev.off()
+
 # Capitulo 17: ejemplos de mapeo, comparacion perceptiva y ejes honestos.
 open_svg("17-gramatica-grafica.svg", 9.4, 3.8)
 par(mfrow = c(1, 3), mar = c(4.1, 3.8, 2.7, 0.8))

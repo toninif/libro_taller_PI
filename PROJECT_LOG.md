@@ -168,6 +168,7 @@ Fernando aprobó el 2026-09-10 orientar todo el recorrido al proyecto del estudi
 | 2026-09-04 | Separar responsabilidad por archivo: Codex lleva arquitectura, ejemplos, integración y QA; Claude lleva la primera redacción de los capítulos asignados | Permite trabajo paralelo sin conflictos de edición | Fernando / Codex |
 | 2026-09-08 | Publicar la versión actual como repositorio y sitio públicos; mantener el apéndice avanzado diferido | Fernando necesita leer el libro en la tablet y acepta la visibilidad pública | Fernando |
 | 2026-09-12 | Enfoque bilingüe: glosar el término en inglés entre paréntesis en la primera aparición del término clave, sin repetir dentro del mismo capítulo (patrón del cap. 05); el glosario bilingüe (@sec-glosario) es el mapa maestro | Que el estudiante reconozca los términos de la interfaz de jamovi y de los papers sin recargar la lectura | Fernando |
+| 2026-12-26 | Escribir el apéndice `a1-para-ir-mas-lejos.qmd` (regresión lineal, ANOVA factorial y de medidas repetidas). Reemplaza el estado diferido de AP1 | Dar un paso siguiente a quien lo necesite, fuera del núcleo de la materia | Fernando |
 
 ## Registro de actividad
 
@@ -330,7 +331,7 @@ Estados de arranque en `PENDIENTE` a propósito: la asignación es trabajo previ
 | B4 | D — Apéndices restantes | Guía rápida "qué análisis / qué gráfico según tipo y nivel de variable" (una carilla). Plantillas: diccionario de datos, preparación de la base, reporte de resultados (`plantillas/`). Apéndice de instalación de jamovi y módulos (jmvplots, jjstatsplot), desde Modules → jamovi library | 8 | B1, B3 | EN REVISIÓN — Claude — 2026-09-12 |
 | B5 | E — Diseño y presentación | Imagen más linda del proyecto. Emojis (o similar) en diseño/presentación | 1, 2 | resto | EN REVISIÓN — Claude — 2026-09-12 |
 
-**Criterio transversal para todas las tandas:** `quarto render` sin errores al cerrar cada tanda; respetar `GUIA_EDITORIAL.md` (tono, vocabulario, rótulo "La idea en una línea"); no reabrir tareas de la primera edición sin hallazgo concreto; mantener el enfoque íntegro con jamovi y el nivel (no enseñar estadística, enseñar a razonar). El apéndice avanzado diferido (AP1) no se reactiva salvo pedido de Fernando.
+**Criterio transversal para todas las tandas:** `quarto render` sin errores al cerrar cada tanda; respetar `GUIA_EDITORIAL.md` (tono, vocabulario, rótulo "La idea en una línea"); no reabrir tareas de la primera edición sin hallazgo concreto; mantener el enfoque íntegro con jamovi y el nivel (no enseñar estadística, enseñar a razonar). El apéndice avanzado diferido (AP1) no se reactiva salvo pedido de Fernando. Fernando lo pidió el 2026-12-26.
 
 **Coordinación de arranque (2026-09-12):** Fernando corre Codex en otra terminal. Empezar por **B1** (tanda A). Al cerrar B1, dejar `EN REVISIÓN` y avisar aquí para que Claude revise antes de tomar B2.
 
@@ -341,3 +342,13 @@ Estados de arranque en `PENDIENTE` a propósito: la asignación es trabajo previ
 ## Interfaz de jamovi en español — 2026-09-14
 
 **UI-ES | HECHO — Codex — 2026-09-14.** Traducidas al español todas las rutas, pestañas, botones, paneles, casillas y opciones de jamovi en los capítulos 02, 03 y 05–15, el capítulo 17 y los apéndices 2 y 5. También se actualizaron `GUIA_EDITORIAL.md`, `brief-libro-jamovi.md` y `plantillas/preparacion-de-la-base.md` para fijar el nuevo criterio y evitar que reaparezcan comandos bilingües. Esta decisión reemplaza el criterio anterior de mostrar comandos en inglés o en formato bilingüe; el glosario conserva su columna inglesa porque es contenido de consulta, no una instrucción de interfaz. Las funciones `SUM` y `MEAN` permanecen sin traducir porque son sintaxis literal de las fórmulas. Etiquetas contrastadas contra los archivos de traducción española instalados con jamovi 2.7.31 (`Resources/i18n/es.json` y `Resources/modules/jmv/R/jmv/i18n/es.json`), incluidas las formulaciones oficiales **Tramas**, **Separa por** y **Agrupar Variable**. Validación: auditoría sin comandos ingleses residuales fuera del glosario, `git diff --check` sin errores, `quarto render` exitoso (23 páginas) y revisión visual representativa en escritorio y vista angosta de los capítulos 05, 12 y 14. Se preservaron los cambios locales ajenos a esta tarea.
+
+## Apéndice «Para ir más lejos» — 2026-12-26
+
+**AP1 | EN REVISIÓN — Claude — 2026-12-26.** Pedido de Fernando. Escritas las tres secciones de `a1-para-ir-mas-lejos.qmd` en la rama `apendice-para-ir-mas-lejos`, separada de la revisión final. Cada sección sigue el orden de los capítulos de análisis (cuándo se usa, paso a paso, ejemplo, reporte APA). El capítulo ahora tiene el identificador `sec-mas-lejos` y lo enlazan la presentación, 08, 12, 13 y 16, que lo daban por pendiente.
+
+**Ejemplos.** Calculados con R 4.3.3 y cotejados con statsmodels. Regresión de `procrastinacion` sobre `horas_estudio` (n = 72) y sobre `horas_estudio` y `trabaja` (n = 70). ANOVA de `turno` × `trabaja` con sumas de cuadrados tipo III (n = 70). Medidas repetidas con la base del taller. La figura `a1-anova-factorial.svg` sale de `datos/generar_graficos.R`.
+
+**Límite.** La base del taller tiene dos momentos. Permite mostrar que *F* es la *t* pareada al cuadrado, pero no la esfericidad ni las comparaciones entre momentos. No se inventaron resultados. Queda para Fernando decidir si se agrega una tercera medición sintética.
+
+**Validación.** `quarto render` completo exitoso (24 páginas), sin referencias rotas y sin desbordes en 1100 y 390 px. Las etiquetas de los menús salen de la traducción al español de jamovi 2.7.30. Falta el recorrido en la aplicación.

@@ -40,7 +40,7 @@ No confundas “dos variables” con “relación”. Una comparación entre dos
 | ¿Dos categorías se asocian? | Dos variables categóricas | Chi-cuadrado de independencia (chi-square) | @sec-chi |
 :::
 
-Esa tabla cubre el núcleo de la materia, no todas las preguntas posibles. Si querés predecir un resultado con varias variables, controlar covariables o analizar diseños más complejos, mirá el apéndice cuando ya domines esta lógica.
+Esa tabla cubre el núcleo de la materia, no todas las preguntas posibles. Si querés estudiar un resultado con varias variables a la vez, combinar dos factores o comparar tres o más momentos, mirá el @sec-mas-lejos cuando ya domines esta lógica.
 
 Descargá el [árbol de decisión para análisis básicos](plantillas/arbol-de-decision.md). Imprimilo o tenelo abierto mientras completás tu plan de análisis.
 
