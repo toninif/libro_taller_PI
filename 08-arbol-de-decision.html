@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.19">
+<meta name="generator" content="quarto-1.11.10">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -40,14 +40,15 @@ ul.task-list li input[type="checkbox"] {
 <link href="./07-describir-y-mostrar.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-fd0503e23dce65854c81c5baaade3bdf.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-f96d2219453da0876632d9fd1d208777.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -80,17 +81,17 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="libro.css">
 </head>
 
-<body class="nav-sidebar floating quarto-light">
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Saltar al contenido principal</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-  <nav class="quarto-secondary-nav">
+  <nav class="quarto-secondary-nav" aria-label="Barra de herramientas">
     <div class="container-fluid d-flex">
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./08-arbol-de-decision.html">Parte II. Elegir y ejecutar</a></li><li class="breadcrumb-item"><a href="./08-arbol-de-decision.html"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">El árbol de decisión</span></a></li></ol></nav>
-        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        <nav class="quarto-page-breadcrumbs" aria-label="Hilo de Ariadna"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./08-arbol-de-decision.html">Parte II. Elegir y ejecutar</a></li><li class="breadcrumb-item"><a href="./08-arbol-de-decision.html"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">El árbol de decisión</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Buscar" onclick="window.quartoOpenSearch();">
         <i class="bi bi-search"></i>
@@ -101,7 +102,7 @@ ul.task-list li input[type="checkbox"] {
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Sitio web">
     <div class="pt-lg-2 mt-2 text-left sidebar-header">
     <div class="sidebar-title mb-0 py-0">
       <a href="./">Pensar el análisis antes de los datos</a> 
@@ -131,13 +132,10 @@ ul.task-list li input[type="checkbox"] {
 </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
- <span class="menu-text">Apertura. Pensar el análisis antes de los datos</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Alternar sección">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Apertura. Pensar el análisis antes de los datos</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./01-de-la-pregunta-al-analisis.html" class="sidebar-item-text sidebar-link">
@@ -154,13 +152,10 @@ ul.task-list li input[type="checkbox"] {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
- <span class="menu-text">Parte I. Los datos en orden</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Alternar sección">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Parte I. Los datos en orden</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./03-anatomia-de-una-base.html" class="sidebar-item-text sidebar-link">
@@ -195,13 +190,10 @@ ul.task-list li input[type="checkbox"] {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
- <span class="menu-text">Parte II. Elegir y ejecutar</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Alternar sección">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Parte II. Elegir y ejecutar</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./08-arbol-de-decision.html" class="sidebar-item-text sidebar-link active">
@@ -248,13 +240,10 @@ ul.task-list li input[type="checkbox"] {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
- <span class="menu-text">Parte III. Comunicar</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Alternar sección">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">Parte III. Comunicar</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./15-informar-en-apa.html" class="sidebar-item-text sidebar-link">
@@ -277,13 +266,10 @@ ul.task-list li input[type="checkbox"] {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
- <span class="menu-text">Apéndices</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Alternar sección">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">Apéndices</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./a1-para-ir-mas-lejos.html" class="sidebar-item-text sidebar-link">
@@ -322,7 +308,7 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">Tabla de contenidos</h2>
    
   <ul>
@@ -339,9 +325,9 @@ ul.task-list li input[type="checkbox"] {
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content" id="quarto-document-content" tabindex="-1">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./08-arbol-de-decision.html">Parte II. Elegir y ejecutar</a></li><li class="breadcrumb-item"><a href="./08-arbol-de-decision.html"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">El árbol de decisión</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Hilo de Ariadna"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./08-arbol-de-decision.html">Parte II. Elegir y ejecutar</a></li><li class="breadcrumb-item"><a href="./08-arbol-de-decision.html"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">El árbol de decisión</span></a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title"><span id="sec-arbol" class="quarto-section-identifier"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">El árbol de decisión</span></span></h1>
 </div>
@@ -449,30 +435,31 @@ ul.task-list li input[type="checkbox"] {
 </tbody>
 </table>
 </div>
-<p>Esa tabla cubre el núcleo de la materia, no todas las preguntas posibles. Si querés predecir un resultado con varias variables, controlar covariables o analizar diseños más complejos, mirá el apéndice cuando ya domines esta lógica.</p>
+<p>Esa tabla cubre el núcleo de la materia, no todas las preguntas posibles. Si querés estudiar un resultado con varias variables a la vez, combinar dos factores o comparar tres o más momentos, mirá el <a href="a1-para-ir-mas-lejos.html" class="quarto-xref"><span>Apéndice A</span></a> cuando ya domines esta lógica.</p>
 <p>Descargá el <a href="plantillas/arbol-de-decision.md">árbol de decisión para análisis básicos</a>. Imprimilo o tenelo abierto mientras completás tu plan de análisis.</p>
 </section>
 <section id="un-recorrido-con-el-caso-del-libro" class="level2" data-number="8.4">
 <h2 data-number="8.4" class="anchored" data-anchor-id="un-recorrido-con-el-caso-del-libro"><span class="header-section-number">8.4</span> Un recorrido con el caso del libro</h2>
-<p>Tomemos la encuesta de estudiantes. La variable <code>procrastinacion</code> es continua. Si preguntás si cambia entre <code>trabaja = sí</code> y <code>trabaja = no</code>, comparás dos grupos distintos con una t independiente. Si preguntás si cambia entre <code>turno = mañana</code>, <code>tarde</code> y <code>noche</code>, comparás tres grupos mediante ANOVA. El resultado es el mismo, pero la cantidad de grupos cambia la herramienta.</p>
+<p>Tomemos la encuesta de estudiantes. La variable <code>procrastinacion</code> es continua. Si preguntás si cambia entre <code>trabaja = sí</code> y <code>trabaja = no</code>, comparás dos grupos distintos con una t independiente. Si preguntás si cambia entre <code>turno = mañana</code>, <code>tarde</code> y <code>noche</code>, comparás tres grupos mediante ANOVA. La variable de resultado es la misma, pero la cantidad de grupos cambia la herramienta.</p>
 <p>Si, en cambio, preguntás si <code>horas_estudio</code> se relaciona con <code>procrastinacion</code>, cada estudiante aporta dos cantidades. La herramienta es una correlación. Y si querés saber si <code>trabaja</code> se asocia con <code>aprobo_parcial</code>, ambas variables son categorías. Armás una tabla de contingencia (contingency table) y usás chi-cuadrado.</p>
 <p>Una misma base permite responder varias preguntas. En tu proyecto vas a seguir las que definiste en el plan, con el análisis adecuado para cada una.</p>
 </section>
 <section id="en-el-fondo-un-solo-modelo" class="level2" data-number="8.5">
 <h2 data-number="8.5" class="anchored" data-anchor-id="en-el-fondo-un-solo-modelo"><span class="header-section-number">8.5</span> En el fondo, un solo modelo</h2>
 <p>El árbol enumera herramientas con nombres distintos, y eso puede dar la impresión de que cada análisis es un aparato separado con sus propias reglas. No lo es. Todos responden la misma pregunta de base: <strong>¿el valor de una variable cambia según el valor de otra?</strong> Cambia la forma de la variable que usás para explicar, no la pregunta.</p>
-<p>Pensalo con dos análisis que parecen muy distintos. La t de muestras independientes pregunta si la media de <code>procrastinacion</code> cambia entre dos categorías, quienes trabajan y quienes no. La correlación pregunta si <code>procrastinacion</code> cambia a medida que suben las <code>horas_estudio</code>. En los dos casos hay una variable de resultado y otra que la explica; lo único que cambia es que la explicativa es una categoría de dos niveles en un caso y una cantidad continua en el otro. De hecho, si codificás el grupo como 0 y 1 y corrés una correlación, obtenés la misma información que la t: no son dos mundos, son la misma idea vista desde dos entradas. La ANOVA extiende eso a una explicativa con tres o más categorías, y todas descomponen lo mismo: cuánta de la variación del resultado acompaña a la variable explicativa y cuánta queda sin explicar.</p>
+<p>Pensalo con dos análisis que parecen muy distintos. La t de muestras independientes pregunta si la media de <code>procrastinacion</code> cambia entre dos categorías, quienes trabajan y quienes no. La correlación pregunta si <code>procrastinacion</code> cambia a medida que suben las <code>horas_estudio</code>. En los dos casos hay una variable de resultado y otra que la explica. Acá “explicar” nombra el papel de la variable en el análisis, no una causa. Lo único que cambia es que la explicativa es una categoría de dos niveles en un caso y una cantidad continua en el otro.</p>
+<p>Podés comprobarlo con los datos del libro. La t de Student que compara la procrastinación entre quienes trabajan y quienes no da <em>p</em> = .009 (<a href="11-dos-grupos.html" class="quarto-xref"><span>Capítulo 11</span></a>). Si codificás el grupo como 0 y 1 y corrés una correlación de Pearson, obtenés <em>r</em> = .31 con el mismo valor <em>p</em>. Es la misma idea vista desde dos entradas. La ANOVA extiende eso a una explicativa con tres o más categorías. En todos los casos la pregunta es cuánta de la variación del resultado acompaña a la variable explicativa y cuánta queda sin explicar. La t de una muestra y la pareada son la versión más simple, porque comparan un solo promedio (el de la variable o el de las diferencias) con un valor fijo.</p>
 <p>Chi-cuadrado queda un paso al costado, porque compara frecuencias en lugar de promedios, pero comparte la pregunta de fondo: ¿estas dos variables se mueven de forma independiente o no? En estadística esta unidad se formaliza bajo la idea de un modelo lineal general, que excede el alcance del libro. Para tu trabajo alcanza con quedarte con la intuición: elegís una herramienta u otra por la forma de tus variables y por cómo vas a interpretar el resultado, no porque sean teorías rivales. Por eso el árbol no te pide adivinar un test, sino definir bien tu resultado y tu variable explicativa; con eso, el análisis casi se elige solo.</p>
 </section>
 <section id="tres-desvíos-frecuentes" class="level2" data-number="8.6">
 <h2 data-number="8.6" class="anchored" data-anchor-id="tres-desvíos-frecuentes"><span class="header-section-number">8.6</span> Tres desvíos frecuentes</h2>
 <p><strong>Convertir números en grupos por costumbre.</strong> Dividir <code>horas_estudio</code> en “pocas” y “muchas” horas para hacer una t puede hacerte perder información. Si la pregunta es por la relación entre horas y procrastinación, empezá por correlación.</p>
-<p><strong>Usar correlación para comparar categorías.</strong> Codificar <code>trabaja</code> como 0 y 1 no transforma una comparación de grupos en una pregunta de relación continua. El código es una etiqueta conveniente, no una escala.</p>
-<p><strong>Elegir según el resultado deseado.</strong> No probás t, ANOVA y correlación para quedarte con el <code>p</code> que te gusta. La pregunta y el plan indican el análisis antes de mirar el resultado.</p>
+<p><strong>Usar correlación para comparar categorías.</strong> Como viste recién, con <code>trabaja</code> codificada como 0 y 1 la cuenta llega al mismo valor <em>p</em>. Lo que se pierde es la lectura, porque <em>r</em> no dice cuántos puntos separan a los grupos. Si tu pregunta compara dos grupos, informala como comparación, con sus medias y la diferencia. Con tres categorías o más, como <code>turno</code>, los códigos son etiquetas y esa correlación no tiene sentido.</p>
+<p><strong>Elegir según el resultado deseado.</strong> No probás t, ANOVA y correlación para quedarte con el <em>p</em> que te gusta. La pregunta y el plan indican el análisis antes de mirar el resultado.</p>
 </section>
 <section id="antes-de-hacer-clic" class="level2" data-number="8.7">
 <h2 data-number="8.7" class="anchored" data-anchor-id="antes-de-hacer-clic"><span class="header-section-number">8.7</span> Antes de hacer clic</h2>
-<p>Elegido el análisis, todavía faltan dos pasos. Primero, revisá que los casos sean los que querés analizar y que los datos faltantes estén declarados. Segundo, consultá los supuestos del capítulo siguiente. Un análisis correcto para la pregunta puede requerir una alternativa si los datos no cumplen ciertas condiciones.</p>
+<p>Elegido el análisis, todavía faltan dos pasos. Primero, revisá que los casos sean los que querés analizar y que los datos faltantes estén declarados. Segundo, consultá los supuestos del <a href="09-supuestos.html" class="quarto-xref"><span>Capítulo 9</span></a>. Un análisis correcto para la pregunta puede requerir una alternativa si los datos no cumplen ciertas condiciones.</p>
 <p>Dejá escrita la justificación en tu plan. Podés empezar con “Para responder mi pregunta voy a usar ___ porque mi resultado es ___ y mi otra variable es ___”. Si te cuesta completarla, revisá las definiciones antes de abrir el análisis.</p>
 </section>
 <section id="en-tu-proyecto" class="level2" data-number="8.8">
@@ -568,11 +555,30 @@ ul.task-list li input[type="checkbox"] {
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
         var filterRegex = new RegExp("https:\/\/toninif\.github\.io\/libro_taller_PI\/");
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -586,8 +592,70 @@ ul.task-list li input[type="checkbox"] {
             if (link.getAttribute("rel") === null) {
               link.setAttribute("rel", "noopener");
             }
+            describeNewWindow(link);
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -601,6 +669,7 @@ ul.task-list li input[type="checkbox"] {
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -763,44 +832,54 @@ ul.task-list li input[type="checkbox"] {
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -899,7 +978,10 @@ ul.task-list li input[type="checkbox"] {
     }
   });
   </script>
-<nav class="page-navigation">
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Código desplazable","output":"Salida desplazable"};
+  </script>
+<nav class="page-navigation" aria-label="Página">
   <div class="nav-page nav-page-previous">
       <a href="./07-describir-y-mostrar.html" class="pagination-link" aria-label="Describir y mostrar">
         <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Describir y mostrar</span></span>
