@@ -35,7 +35,7 @@ Si todavía no tenés un proyecto propio, armá uno de práctica con la encuesta
 
 Cuando llegues al análisis que necesita tu proyecto, retomá la pregunta y las variables del plan. Verificá los supuestos, ejecutá el análisis y escribí una frase de resultado. Guardá el archivo de jamovi y registrá cualquier cambio respecto de lo previsto, con su motivo. Si algo no encaja, revisá las definiciones y la preparación de la base antes de interpretar.
 
-El apéndice señala temas que quedan para una próxima edición. Con el recorrido central podés completar los proyectos que usan los análisis abordados en la materia.
+Con el recorrido central podés completar los proyectos que usan los análisis abordados en la materia. Si tu pregunta pide algo más, el @sec-mas-lejos presenta la regresión lineal, el ANOVA factorial y el de medidas repetidas. Los demás apéndices son para consultar mientras trabajás.
 
 ------------------------------------------------------------------------
 

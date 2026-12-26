@@ -35,6 +35,7 @@ Tenelo al lado mientras escribís el plan, no después de obtener el resultado. 
 
 Al final del libro hay apéndices para consultar sin releer un capítulo entero.
 
+- [Para ir más lejos](a1-para-ir-mas-lejos.qmd). Regresión lineal, ANOVA factorial y de medidas repetidas, por si tu pregunta los necesita.
 - [Guía rápida: qué análisis y qué gráfico](a4-guia-rapida.qmd). Una carilla que cruza la pregunta y el tipo de variable con el análisis y su gráfico.
 - [Glosario bilingüe](a3-glosario-bilingue.qmd). Los términos del libro con su equivalente en inglés y una definición breve.
 - [Paletas de colores accesibles](a2-paletas-accesibles.qmd). Colores listos para distinguir grupos en un gráfico.
