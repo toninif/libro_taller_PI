@@ -170,6 +170,7 @@ Fernando aprobó el 2026-09-10 orientar todo el recorrido al proyecto del estudi
 | 2026-09-12 | Enfoque bilingüe: glosar el término en inglés entre paréntesis en la primera aparición del término clave, sin repetir dentro del mismo capítulo (patrón del cap. 05); el glosario bilingüe (@sec-glosario) es el mapa maestro | Que el estudiante reconozca los términos de la interfaz de jamovi y de los papers sin recargar la lectura | Fernando |
 | 2026-12-26 | Escribir el apéndice `a1-para-ir-mas-lejos.qmd` (regresión lineal, ANOVA factorial y de medidas repetidas). Reemplaza el estado diferido de AP1 | Dar un paso siguiente a quien lo necesite, fuera del núcleo de la materia | Fernando |
 | 2026-12-26 | Seguir los nombres de la interfaz en español de jamovi 2.7.41, la estable actual, en lugar de los de la 2.7.31. El apéndice 5 conserva la tabla de nombres anteriores | Es la versión que van a instalar los estudiantes | Fernando |
+| 2026-12-26 | Mantener la base del taller con dos mediciones, sin agregar una tercera sintética para el ejemplo de medidas repetidas del apéndice 1 | Decisión de Fernando | Fernando |
 
 ## Registro de actividad
 
@@ -380,6 +381,6 @@ Estados de arranque en `PENDIENTE` a propósito: la asignación es trabajo previ
 
 **Ejemplos.** Calculados con R 4.3.3 y cotejados con statsmodels. Regresión de `procrastinacion` sobre `horas_estudio` (n = 72) y sobre `horas_estudio` y `trabaja` (n = 70). ANOVA de `turno` × `trabaja` con sumas de cuadrados tipo III (n = 70). Medidas repetidas con la base del taller. La figura `a1-anova-factorial.svg` sale de `datos/generar_graficos.R`.
 
-**Límite.** La base del taller tiene dos momentos. Permite mostrar que *F* es la *t* pareada al cuadrado, pero no la esfericidad ni las comparaciones entre momentos. No se inventaron resultados. Queda para Fernando decidir si se agrega una tercera medición sintética.
+**Límite.** La base del taller tiene dos momentos. Permite mostrar que *F* es la *t* pareada al cuadrado, pero no la esfericidad ni las comparaciones entre momentos. No se inventaron resultados. Fernando decidió el 2026-12-26 dejar la base con dos mediciones, así que el ejemplo queda como está.
 
 **Validación.** `quarto render` completo exitoso (24 páginas), sin referencias rotas y sin desbordes en 1100 y 390 px. Las etiquetas de los menús salen de la traducción al español de jamovi 2.7.30. Falta el recorrido en la aplicación.
