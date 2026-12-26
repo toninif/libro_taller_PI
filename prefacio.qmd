@@ -17,13 +17,13 @@ Vas a encontrar un recorrido para pasar de una pregunta a un resultado que pueda
 -   Definir una pregunta, unos objetivos e hipótesis y un plan de análisis antes de recolectar.
 -   Armar, documentar y preparar una base sin perder de vista qué representa cada variable.
 -   Elegir y ejecutar los análisis centrales de la materia (en este caso utilizando jamovi, pero hay otras opciones). Esto va desde los descriptivos hasta pruebas t, ANOVA de un factor, correlación y chi-cuadrado.
--   Leer los resultados, entenderlos y comunicarlos utilizando un formato en específico (sí, normas APA), así como tablas y gráficos.
+-   Leer los resultados, entenderlos y comunicarlos utilizando un formato específico (sí, normas APA), así como tablas y gráficos.
 
 Para los análisis vamos a usar jamovi. El plan y el informe los podés escribir en tu procesador de texto habitual, y el diccionario en una planilla. No hace falta saber programar (aunque es una habilidad deseable y te aliento a que la adquieras si te interesa). Sí hace falta saber qué opción responde tu pregunta y qué mirar después de seleccionarla. Los ejemplos usan datos sintéticos de estudiantes. Solo sirven para practicar el procedimiento, no para sacar conclusiones sobre una población real.
 
 ## Recorrido
 
-La Apertura empieza con la pregunta (@sec-pregunta) y el plan de análisis (@sec-plan), y termina con la organización del proyecto (@sec-proyecto). En la Parte I vas a preparar y describir la base. La Parte II te ayuda a elegir un análisis, revisar sus supuestos e interpretar el resultado. La Parte III se ocupa del informe y de los recursos que acompañan el trabajo.
+La Apertura empieza con la pregunta (@sec-pregunta) y el plan de análisis (@sec-plan), y termina con la organización del proyecto (@sec-proyecto). En la Parte I vas a preparar y describir la base. La Parte II te ayuda a elegir un análisis, revisar sus supuestos e interpretar el resultado. La Parte III se ocupa del informe, de los recursos que acompañan el trabajo y de cómo pensar los gráficos.
 
 El recorrido es acumulativo. Si estás empezando un trabajo práctico, seguí la Apertura y la Parte I mientras armás tu proyecto. Si ya tenés una pregunta y una base, revisá el @sec-plan y organizá los archivos como se propone en @sec-proyecto antes de continuar. Al llegar al @sec-arbol, elegí los capítulos de análisis que correspondan a tu pregunta. Podés practicar los demás con los ejemplos del libro, pero tu proyecto no necesita usar todas las pruebas.
 
@@ -35,7 +35,7 @@ Si todavía no tenés un proyecto propio, armá uno de práctica con la encuesta
 
 Cuando llegues al análisis que necesita tu proyecto, retomá la pregunta y las variables del plan. Verificá los supuestos, ejecutá el análisis y escribí una frase de resultado. Guardá el archivo de jamovi y registrá cualquier cambio respecto de lo previsto, con su motivo. Si algo no encaja, revisá las definiciones y la preparación de la base antes de interpretar.
 
-El apéndice señala temas que quedan para una próxima edición. Con el recorrido central podés completar los proyectos que usan los análisis abordados en la materia.
+Con el recorrido central podés completar los proyectos que usan los análisis abordados en la materia. Si tu pregunta pide algo más, el @sec-mas-lejos presenta la regresión lineal, el ANOVA factorial y el de medidas repetidas. Los demás apéndices son para consultar mientras trabajás.
 
 ------------------------------------------------------------------------
 

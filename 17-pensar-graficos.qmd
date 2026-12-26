@@ -17,13 +17,13 @@ Un diagrama de dispersión mapea dos variables continuas a dos posiciones, una e
 
 ## Qué percibe bien el ojo
 
-No todas las propiedades visuales se leen con la misma precisión. Cuando dos cosas están alineadas sobre un mismo eje, comparamos sus posiciones con mucha exactitud: vemos enseguida cuál está más arriba y por cuánto. La longitud sobre una base común, como la altura de dos barras que arrancan de la misma línea, también se estima bien. En cambio, estimamos con mucho más error los ángulos, las áreas y las intensidades de color. Podemos decir que un área es "más grande", pero no cuánto más.
+No todas las propiedades visuales se leen con la misma precisión (Cleveland & McGill, 1984). Cuando dos cosas están alineadas sobre un mismo eje, comparamos sus posiciones con mucha exactitud: vemos enseguida cuál está más arriba y por cuánto. La longitud sobre una base común, como la altura de dos barras que arrancan de la misma línea, también se estima bien. En cambio, estimamos con mucho más error los ángulos, las áreas y las intensidades de color. Podemos decir que un área es "más grande", pero no cuánto más.
 
 Ese hecho, y no una cuestión de gusto, es lo que decide entre un gráfico y otro. De ahí sale el caso más conocido.
 
 ### Por qué el gráfico de torta casi nunca conviene
 
-Una torta representa cada categoría como una porción, es decir, como un ángulo y un área. Le pide al ojo justo lo que peor estima. Para comparar dos porciones parecidas tenés que juzgar dos ángulos, y ahí nos equivocamos. Las mismas cantidades en un gráfico de barras se convierten en alturas sobre un eje común, que es lo que mejor leemos: la comparación se vuelve inmediata. Con dos o tres categorías la torta todavía se defiende; con cinco, seis o más porciones se vuelve casi ilegible y la gente termina leyendo los números impresos encima, lo que significa que el gráfico ya no está haciendo su trabajo.
+Una torta representa cada categoría como una porción, es decir, como un ángulo y un área. Le pide al ojo justo lo que peor estima. Para comparar dos porciones parecidas tenés que juzgar dos ángulos, y ahí nos equivocamos. Las mismas cantidades en un gráfico de barras se convierten en alturas sobre un eje común, que es lo que mejor leemos: la comparación se vuelve inmediata. Con dos categorías la torta todavía se defiende. A partir de tres empieza a costar, y con cinco o seis porciones se vuelve casi ilegible y la gente termina leyendo los números impresos encima, lo que significa que el gráfico ya no está haciendo su trabajo.
 
 No se trata de una prohibición suelta ("nunca uses torta"), sino de un ejemplo del principio general: elegí la propiedad visual que el ojo lee con precisión para la comparación que te importa. Casi siempre, para comparar cantidades entre categorías, esa propiedad es la longitud de una barra sobre un eje común.
 
@@ -35,12 +35,14 @@ Los errores frecuentes en gráficos comparten una raíz: distorsionan el mapeo e
 
 | Práctica a evitar | Por qué distorsiona |
 |---|---|
-| Cortar el eje vertical para que no arranque en cero | Exagera diferencias: una brecha real de dos puntos puede parecer enorme, porque el largo de la barra deja de ser proporcional a la cantidad. |
+| Cortar el eje vertical de un gráfico de barras para que no arranque en cero | Exagera diferencias: una brecha real de dos puntos puede parecer enorme, porque el largo de la barra deja de ser proporcional a la cantidad. |
 | Agregar profundidad o efectos 3D | La perspectiva cambia áreas y ángulos según la posición; dos valores iguales se ven distintos y ninguno se lee bien. |
 | Amontonar demasiadas categorías o series | El ojo pierde el hilo cuando hay que rastrear diez colores o veinte barras; el gráfico deja de responder una pregunta y pasa a ser un volcado de datos. |
 | Usar color solo para decorar | Si el color no codifica ninguna variable, agrega ruido y compite con la información que sí importa. |
 
 En todos los casos el criterio es el mismo: si un elemento visual no representa un dato o no ayuda a leer una comparación, está de más.
+
+La regla del cero vale para las barras, porque ahí el dato se lee en el largo. Un diagrama de dispersión, un boxplot o un gráfico de medias se leen por la posición, y su eje puede empezar cerca de los datos, como en las figuras de los capítulos anteriores.
 
 ![Los porcentajes de aprobación del ejemplo de chi-cuadrado con dos escalas verticales. El eje que comienza en cero conserva la proporción entre los valores; el eje truncado exagera visualmente la diferencia.](figuras/17-ejes-honestos.svg){#fig-ejes-honestos}
 
@@ -56,18 +58,22 @@ En este libro el gráfico nunca fue un adorno que se pega al final del informe. 
 
 ## Graficar en jamovi: de fábrica y con plugins
 
-jamovi ya trae, sin instalar nada, los gráficos que usaste en todo el libro. En **Exploración → Descriptivas**, dentro de **Tramas**, están las barras para categóricas, los histogramas y las curvas de densidad para continuas, los boxplots para comparar grupos y el diagrama de dispersión. Los análisis, además, ofrecen sus propios gráficos en **Comprobaciones de Supuestos** y **Tramas**, como la gráfica Q-Q o el gráfico de medias del ANOVA. Para el recorrido de esta materia, eso alcanza.
+jamovi ya trae, sin instalar nada, los gráficos que usaste en todo el libro. En **Exploración → Descriptivas**, dentro de **Gráficos**, están las barras para categóricas, los histogramas y las curvas de densidad para continuas y los boxplots para comparar grupos. El diagrama de dispersión se pide en la solapa **Gráficos**, al lado de **Análisis**, que reúne gráficos de barras, de caja, histogramas, de dispersión y de líneas con más opciones de formato. Los análisis, además, ofrecen sus propios gráficos en **Comprobaciones de Supuestos** y **Gráficos**, como la gráfica Q-Q o el gráfico de medias del ANOVA. Para el recorrido de esta materia, eso alcanza.
 
-Si querés más control o gráficos listos para publicar, jamovi tiene módulos que se instalan en un par de clics desde **Módulos → Biblioteca jamovi**, sin reiniciar el programa. Dos son especialmente útiles. **jmvplots**, oficial, es un envoltorio de *ggplot2* que te deja armar gráficos personalizados con más opciones de formato. **jjstatsplot**, basado en *ggstatsplot*, produce gráficos "listos para publicar" que integran en una sola imagen el gráfico, el resultado del test y el tamaño de efecto. Son un buen paso siguiente cuando el gráfico va a un póster o a un artículo, pero no los necesitás para completar los capítulos de este libro.
+Los gráficos de esa solapa vienen de **jmvplots**, el módulo oficial basado en *ggplot2*, que está incluido en jamovi desde la versión 2.7. Si además querés gráficos listos para publicar, podés sumar **jjstatsplot** en un par de clics desde **Módulos → Biblioteca jamovi**, sin reiniciar el programa. Está basado en *ggstatsplot* e integra en una sola imagen el gráfico, el resultado del test y el tamaño de efecto. Es un buen paso siguiente cuando el gráfico va a un póster o a un artículo, pero no lo necesitás para completar los capítulos de este libro.
 
 ## En tu proyecto
 
-Revisá los gráficos que ya exportaste a `resultados/`. Para cada uno, preguntate qué variable está en la posición, cuál en el largo y cuál en el color, y si esa elección hace visible la comparación de tu pregunta. Si alguno usa una torta para comparar más de dos categorías, un eje cortado o color decorativo, rehacelo con el criterio de este capítulo y dejá anotado en el registro por qué lo cambiaste. Comprobá también que la paleta sea accesible.
+Revisá los gráficos que ya exportaste a `resultados/`. Para cada uno, preguntate qué variable está en la posición, cuál en el largo y cuál en el color, y si esa elección hace visible la comparación de tu pregunta. Si alguno usa una torta para comparar más de dos categorías, barras con el eje cortado o color decorativo, rehacelo con el criterio de este capítulo y dejá anotado en el registro por qué lo cambiaste. Comprobá también que la paleta sea accesible.
 
 ## Autochequeo
 
 1. Para tu gráfico principal, ¿podés decir qué variable representa cada propiedad visual (posición, largo, color)?
 2. La comparación que te importa, ¿se apoya en longitud o posición sobre un eje común, y no en ángulos o áreas?
-3. ¿El eje de cantidades arranca en cero y ningún efecto visual exagera las diferencias?
+3. Si es un gráfico de barras, ¿el eje arranca en cero? En cualquier gráfico, ¿evitaste los efectos que exageran las diferencias?
 4. Si usás color, ¿codifica una variable y la paleta es accesible, o es solo decorativo?
 5. ¿Cada elemento del gráfico representa un dato, de modo que se explique solo?
+
+## Referencias
+
+Cleveland, W. S., & McGill, R. (1984). Graphical perception: Theory, experimentation, and application to the development of graphical methods. *Journal of the American Statistical Association, 79*(387), 531–554.

@@ -4,13 +4,13 @@ Este apéndice acompaña al @sec-pensar-graficos. Reúne paletas listas para usa
 
 ## Por qué importa
 
-Cerca de uno de cada doce varones y una de cada doscientas mujeres tiene alguna forma de daltonismo; la más común confunde el rojo con el verde. Si un gráfico separa dos grupos usando justamente rojo y verde, una parte de tu audiencia ve dos tonos casi iguales y pierde la comparación. Una paleta accesible elige colores que se distinguen aun para esas personas, y en escala de grises si el gráfico se imprime en blanco y negro.
+En poblaciones de origen europeo, cerca del 8 % de los varones y del 0.4 % de las mujeres tiene dificultad para distinguir el rojo del verde, la forma más común de daltonismo (Birch, 2012). Si un gráfico separa dos grupos usando justamente rojo y verde, una parte de tu audiencia ve dos tonos casi iguales y pierde la comparación. Una paleta accesible elige colores que se distinguen aun para esas personas.
 
 La regla que vale más que cualquier paleta: **no dejes que el color sea la única pista**. Que los grupos se distingan también por posición, etiqueta directa, forma del punto o tipo de línea. Así el gráfico funciona aunque el color falle.
 
 ## Paleta categórica: Okabe-Ito
 
-Para variables categóricas (turnos, condiciones, sí/no), la paleta de Okabe-Ito está diseñada para ser distinguible con los tipos más comunes de daltonismo. Usá los colores en este orden y con dos o tres suele alcanzar.
+Para variables categóricas (turnos, condiciones, sí/no), la paleta de Okabe-Ito está diseñada para ser distinguible con los tipos más comunes de daltonismo. Usá los colores en este orden y con dos o tres suele alcanzar. Si el gráfico se va a imprimir en blanco y negro, no combines el naranja con el celeste, porque quedan casi en el mismo gris. Para dos grupos, naranja y azul se distinguen bien.
 
 | Color | Código | Uso sugerido |
 |---|---|---|
@@ -27,14 +27,18 @@ Si tenés más de siete categorías, el problema casi nunca es la paleta: es que
 
 ## Paletas de intensidad: secuencial y divergente
 
-Cuando el color representa una cantidad y no una categoría, cambia el criterio. Una escala **secuencial** va de claro a oscuro de un mismo tono, para valores que van de menos a más (por ejemplo, una frecuencia). Una escala **divergente** usa dos tonos que se encuentran en un punto neutro en el medio, para valores que se alejan de un centro en dos direcciones (por ejemplo, diferencias positivas y negativas). Las paletas de ColorBrewer (como `Blues` secuencial o `RdBu` divergente) están probadas para accesibilidad y son las que usan por defecto muchas herramientas basadas en *ggplot2*.
+Cuando el color representa una cantidad y no una categoría, cambia el criterio. Una escala **secuencial** va de claro a oscuro de un mismo tono, para valores que van de menos a más (por ejemplo, una frecuencia). Una escala **divergente** usa dos tonos que se encuentran en un punto neutro en el medio, para valores que se alejan de un centro en dos direcciones (por ejemplo, diferencias positivas y negativas). Entre las paletas de ColorBrewer, `Blues` (secuencial) y `RdBu` (divergente) figuran como aptas para personas con daltonismo. No todas lo son, así que conviene revisarlo antes de elegir otra.
 
 ## Cómo aplicarlas en jamovi
 
-Los gráficos de fábrica de **Exploración → Descriptivas** traen colores fijos y no siempre editables. Cuando necesites controlar la paleta, los módulos que instalás desde **Módulos → Biblioteca jamovi** (@sec-pensar-graficos) te dan esa opción: **jmvplots** y **jjstatsplot** se apoyan en *ggplot2*, donde podés fijar los colores con los códigos de arriba o pedir una paleta de ColorBrewer. Si exportás el gráfico para retocarlo en otra herramienta, copiá estos códigos hexadecimales tal cual.
+Los gráficos de jamovi toman los colores de la paleta que elijas en **Preferencias → Paleta de color**, desde el botón de opciones de arriba a la derecha. El cambio vale para todos los gráficos. Hay paletas para categorías y otras de un solo tono, como **Grises**, que sirve para imprimir en blanco y negro. La de Okabe-Ito no está en esa lista. Si la necesitás, exportá el gráfico, retocalo en otra herramienta y copiá los códigos hexadecimales de arriba tal cual.
 
 ## Autochequeo
 
 1. ¿Los grupos de tu gráfico se distinguen por algo más que el color (posición, etiqueta, forma)?
 2. ¿Usaste una paleta categórica para categorías y una de intensidad para cantidades, y no al revés?
 3. Si imprimís el gráfico en blanco y negro, ¿todavía se entiende?
+
+## Referencias
+
+Birch, J. (2012). Worldwide prevalence of red-green color deficiency. *Journal of the Optical Society of America A, 29*(3), 313–320. https://doi.org/10.1364/JOSAA.29.000313

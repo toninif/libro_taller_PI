@@ -9,17 +9,17 @@ ANOVA de un factor compara el promedio de una variable continua entre tres o má
 
 Usás ANOVA de un factor cuando una variable categórica forma tres o más grupos independientes y querés comparar su resultado continuo. En este libro, `turno` tiene las categorías mañana, tarde y noche, y `procrastinacion` es un puntaje continuo. Queremos saber si el promedio de procrastinación difiere entre turnos.
 
-Si solo tenés dos grupos, la herramienta más directa es la t de muestras independientes del @sec-dos-grupos. Si son las mismas personas medidas tres veces, necesitás un análisis de medidas repetidas, que queda fuera de esta edición. Y si el resultado es categórico, volvé al árbol para revisar si necesitás chi-cuadrado.
+Si solo tenés dos grupos, la herramienta más directa es la t de muestras independientes del @sec-dos-grupos. Si son las mismas personas medidas tres veces, necesitás un ANOVA de medidas repetidas (@sec-mas-lejos). Y si el resultado es categórico, volvé al árbol para revisar si necesitás chi-cuadrado.
 
 ANOVA evita hacer muchas t entre pares. Con tres grupos hay tres comparaciones posibles; con cuatro, seis. Cuantas más pruebas hagas, más fácil es encontrar una diferencia “significativa” por azar. ANOVA hace primero una prueba global para evaluar si hay evidencia de que no todos los promedios son iguales.
 
 ## Paso a paso en jamovi
 
-Abrí `Análisis → ANOVA → ANOVA de Un Factor`. Pasá `procrastinacion` a **Variables Dependientes** y `turno` a **Agrupar Variable**. En **Estadísticas Adicionales**, pedí **Tabla de descriptivas** y **Gráficas descriptivas** para ver los grupos antes del test.
+Abrí `Análisis → ANOVA → ANOVA de Un Factor`. Pasá `procrastinacion` a **Variables Dependientes** y `turno` a **Variables de agrupación**. En **Estadísticas Adicionales**, pedí **Tabla de descriptivas** y **Gráficas descriptivas** para ver los grupos antes del test.
 
-En **Comprobaciones de Supuestos**, tildá **Prueba de Normalidad**, **Gráfica Q-Q** y **Prueba de homogeneidad** (Levene). En **Varianzas**, para reproducir el ANOVA clásico del ejemplo, marcá **Asumir iguales (Fisher)**; Welch aparece seleccionado por defecto. En **Pruebas Post-Hoc**, elegí **Tukey (varianzas iguales)**. Este panel ya toma el factor de **Agrupar Variable**, no pide volver a agregar `turno`. Si usás Welch por varianzas desiguales, la alternativa es **Games-Howell (varianzas diferentes)**.
+En **Comprobaciones de Supuestos**, tildá **Prueba de Normalidad**, **Gráfica Q-Q** y **Prueba de homogeneidad** (Levene). En **Varianzas**, para reproducir el ANOVA clásico del ejemplo, marcá **Asumir iguales (Fisher)**; Welch aparece seleccionado por defecto. En **Pruebas Post-Hoc**, elegí **Tukey (varianzas iguales)**. Este panel ya toma el factor de **Variables de agrupación**, no pide volver a agregar `turno`. Si usás Welch por varianzas desiguales, la alternativa es **Games-Howell (varianzas diferentes)**.
 
-El panel simplificado no ofrece eta cuadrado. Para obtener η² del ANOVA clásico, abrí también `Análisis → ANOVA → ANOVA`, colocá `procrastinacion` en **Variable Dependiente** y `turno` en **Factores Fijos**, y marcá **η²** en **Magnitud del efecto**. Con este único factor, el *F* coincide con el de Fisher del panel anterior. Esta ruta adicional permite reproducir el tamaño de efecto del reporte.
+El panel simplificado no ofrece eta cuadrado. Para obtener η² del ANOVA clásico, abrí también `Análisis → ANOVA → ANOVA`, colocá `procrastinacion` en **Variable Dependiente** y `turno` en **Factores Fijos**, y marcá **η²** en **Tamaño del efecto**. Con este único factor, el *F* coincide con el de Fisher del panel anterior. Esta ruta adicional permite reproducir el tamaño de efecto del reporte.
 
 Primero interpretá la prueba global y después examiná las comparaciones entre pares que correspondan. Mantené las comparaciones previstas en el plan y el ajuste adecuado, aunque algún par parezca más distinto a simple vista.
 
@@ -45,7 +45,7 @@ Tukey aclara dónde están las diferencias. El turno noche presenta mayor procra
 
 ## Leer el gráfico
 
-El gráfico de este análisis es el de medias por grupo, que pedís con **Gráficas descriptivas** en **ANOVA de Un Factor**. Muestra un punto por turno (la media) con una barra de error alrededor. Cuando lo corrés, leé primero la altura de los tres puntos para ver el orden de los turnos, y después el largo de las barras de error: si las de dos turnos casi no se superponen, esa es la diferencia que después confirman las comparaciones de Tukey; si se superponen mucho, como pasa entre tarde y noche, el par probablemente no difiera. Un boxplot por turno complementa la mirada sobre la dispersión de cada grupo. El @sec-pensar-graficos da el marco para leerlo.
+El gráfico de este análisis es el de medias por grupo, que pedís con **Gráficas descriptivas** en **ANOVA de Un Factor**. Muestra un punto por turno (la media) con una barra de error alrededor, que es el intervalo de confianza del 95 % de esa media. Cuando lo corrés, leé primero la altura de los tres puntos para ver el orden de los turnos y después las barras de error. Las de mañana no se superponen con las de los otros dos turnos, y Tukey confirma esas diferencias. Las de tarde y noche se superponen en parte. En ese caso el gráfico no alcanza para decidir, porque dos intervalos pueden superponerse un poco aunque las medias difieran. La respuesta sobre ese par la da Tukey. Un boxplot por turno complementa la mirada sobre la dispersión de cada grupo. El @sec-pensar-graficos da el marco para leerlo.
 
 ![Procrastinación por turno. A la izquierda se muestran las medias y sus intervalos de confianza del 95 %; a la derecha, los boxplots permiten comparar medianas, dispersión y valores alejados antes de interpretar ANOVA.](figuras/12-anova.svg){#fig-anova-turnos}
 

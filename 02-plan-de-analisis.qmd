@@ -27,7 +27,7 @@ Tu hipótesis ya contiene el análisis; solo hay que hacerla explícita. Toda hi
 
 Con los roles asignados, hacete tres preguntas sobre cada variable:
 
-1.  **¿De qué tipo es?** ¿Categórica (grupos, etiquetas) o continua (números con los que tiene sentido promediar)? Esto lo viste en el grado y lo retomamos en el @sec-anatomia. Acá lo único nuevo es que la respuesta *determina el análisis disponible*.
+1.  **¿De qué tipo es?** ¿Categórica (grupos, etiquetas) o continua (números que tiene sentido promediar)? Esto lo viste en el grado y lo retomamos en el @sec-anatomia. Acá lo único nuevo es que la respuesta *determina el análisis disponible*.
 2.  **¿Cómo se define exactamente?** "Trabaja" no es una medición hasta que decidís el corte (¿cuántas horas? ¿Changas cuentan?). "Procrastinación" no es una medición hasta que elegís el instrumento y qué puntaje usás.
 3.  **¿Cuántos valores/grupos tiene?** Dos grupos implican un tipo de análisis, mientras que más de dos grupos llevan a un análisis distinto (@sec-arbol).
 
@@ -47,7 +47,7 @@ Concretamente, escribí dos cosas:
 
 Para escribir esa frase, tuviste que definir dos grupos y decidir que ibas a comparar sus medias de procrastinación. Si te cuesta completarla, revisá qué falta precisar antes de recolectar. Considerá también cómo informarías un resultado distinto del que esperabas. Tanto una diferencia significativa como una no significativa deben tener lugar en el informe.
 
-Cuando tengas los datos, vas a completar la frase con los resultados de jamovi y a pedir la tabla que bosquejaste desde la sección *Análisis*. El plan te permite anticipar qué opciones vas a necesitar.
+Cuando tengas los datos, vas a completar la frase con los resultados de jamovi y a pedir la tabla que bosquejaste desde la solapa **Análisis**. El plan te permite anticipar qué opciones vas a necesitar.
 
 ## El plan de análisis en una página
 
@@ -77,7 +77,7 @@ El plan se escribe **antes de recolectar** y puede requerir cambios. Si los dato
 >
 > **4. Análisis previsto:** comparación de medias entre dos grupos independientes (t de Student; @sec-dos-grupos).
 >
-> **5. Supuestos:** normalidad y homogeneidad de varianzas, con las **Comprobaciones de Supuestos** del propio análisis en jamovi. Plan B: Mann-Whitney.
+> **5. Supuestos:** normalidad y homogeneidad de varianzas, con las **Comprobaciones de Supuestos** del propio análisis en jamovi. Plan B: t de Welch si las varianzas son muy distintas y Mann-Whitney si el problema está en la distribución.
 >
 > **6. Resultado esperado:** tabla de medias y desvíos por grupo + la frase con huecos de la sección anterior.
 

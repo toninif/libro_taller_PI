@@ -8,7 +8,7 @@ Como advierte un renombrado estadístico, pensar en el análisis cuando el estud
 
 ## Pensar antes de recolectar
 
-Esta frase de Fisher es deliberadamente exagerada, pero apunta a un problema muy concreto. Mientras llevamos adelante el estudio, muchas decisiones que parecen estadísticas son, en realidad, decisiones de diseño. Y si no se toman antes de recolectar los datos, después ya no tienen solución.
+Esta frase de Fisher (1938) es deliberadamente exagerada, pero apunta a un problema muy concreto. Mientras llevamos adelante el estudio, muchas decisiones que parecen estadísticas son, en realidad, decisiones de diseño. Y si no se toman antes de recolectar los datos, después ya no tienen solución.
 
 Es tentador empezar por el instrumento. Empezar a confeccionar una encuesta, salir a buscar los participantes y recién después preguntarte qué hacer con ellos. El problema con esto aparece cuando abrís la base. Ahí es donde te enterás de que la variable que ibas a usar para agrupar tiene seis categorías cuando necesitabas dos, que mediste el mismo concepto con tres preguntas distintas sin decidir cómo se combinan o que la escala que elegiste no tiene un punto de corte publicado. Ninguno de estos casos apareció de la nada. Son cuestiones de diseño que ahora tenés que solucionar con la base ya abierta.
 
@@ -58,6 +58,8 @@ Antes de pasar al capítulo siguiente, contestá:
 ## Referencias
 
 ::: text-break
+Fisher, R. A. (1938). Presidential address. *Sankhyā: The Indian Journal of Statistics, 4*(1), 14–17.
+
 Gelman, A., & Loken, E. (2013). *The garden of forking paths: Why multiple comparisons can be a problem, even when there is no "fishing expedition" or "p-hacking" and the research hypothesis was posited ahead of time* \[Manuscrito no publicado\]. Department of Statistics, Columbia University. http://www.stat.columbia.edu/\~gelman/research/unpublished/p_hacking.pdf
 
 Nosek, B. A., Ebersole, C. R., DeHaven, A. C., & Mellor, D. T. (2018). The preregistration revolution. *Proceedings of the National Academy of Sciences, 115*(11), 2600–2606. https://doi.org/10.1073/pnas.1708274114

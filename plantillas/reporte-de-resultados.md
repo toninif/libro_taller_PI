@@ -45,6 +45,6 @@ Qué no permite concluir este análisis (causalidad, generalización, tamaño de
 ## Comprobaciones finales
 
 - [ ] Informé el resultado aunque no fuera significativo, con su estimación e intervalo.
-- [ ] Los símbolos estadísticos van en cursiva (*M*, *DE*, *t*, *F*, *p*, *r*, *d*, *η²*, *V*).
+- [ ] Los símbolos en letras latinas van en cursiva (*M*, *DE*, *t*, *F*, *p*, *r*, *d*, *V*) y los griegos en redonda (η², χ²).
 - [ ] La dirección del resultado (quién es mayor, si subió o bajó) está dicha en palabras.
 - [ ] Ningún verbo afirma causalidad que el diseño no permite.

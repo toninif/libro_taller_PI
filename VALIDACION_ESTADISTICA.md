@@ -60,7 +60,7 @@ Fuentes de contraste: [One-Way ANOVA de jamovi](https://docs.jamovi.org/jmv/jmv_
 
 ### Comprobaciones que faltan para cerrar Q01 y Q03
 
-1. Abrir los dos OMV en jamovi 2.7.31 y comprobar tipos, etiquetas y los dos faltantes. Repetir el recorrido de importar/transformar/filtrar del capítulo 06, comprobando que los casos 007 y 058 no queden clasificados como `no`.
+1. Abrir los dos OMV en jamovi 2.7.41 y comprobar tipos, etiquetas y los dos faltantes. Repetir el recorrido de importar/transformar/filtrar del capítulo 06, comprobando que los casos 007 y 058 no queden clasificados como `no`.
 2. Recorrer las opciones de las tres t: media/diferencia/IC, nivel `sí` primero en independientes, post primero en pareadas; contrastar el output con la tabla de esta entrega.
 3. Recorrer ANOVA (Fisher/Tukey y η² en el otro panel), correlación y contingencia sin Yates; inspeccionar los gráficos de supuestos y dispersión.
 4. Claude: revisar el libro en escritorio y móvil, especialmente las tablas de 08/15 y las instrucciones de 10–12. Puede empezar sobre esta entrega; si aparecen nuevas correcciones, volver a validar las páginas afectadas.

@@ -17,6 +17,7 @@ El diccionario se organiza como una tabla donde cada fila describe una columna d
 
 Estos son los campos mínimos:
 
+::: {.table-responsive}
 | Campo | Pregunta que responde | Ejemplo |
 |---|---|---|
 | Nombre | ¿Cómo se llama la columna? | `horas_estudio` |
@@ -25,8 +26,9 @@ Estos son los campos mínimos:
 | Tipo y medida | ¿Es texto, número, nominal, ordinal o continua? | Número decimal; continua. |
 | Valores y etiquetas | ¿Qué respuestas son válidas? | 0 a 60 horas. |
 | Faltantes | ¿Cómo se registra que no hay respuesta? | `-99` = no respondió. |
-| Rol | ¿Para qué puede servir en el análisis? | Variable de resultado. |
+| Rol | ¿Para qué puede servir en el análisis? | Se relaciona con `procrastinacion`. |
 | Notas | ¿Hay un cálculo, filtro o decisión especial? | Revisar valores mayores a 60. |
+:::
 
 No todas las variables necesitan el mismo nivel de detalle. Una variable continua suele requerir rango, unidad y forma de cálculo. Una categórica necesita, además, que cada código quede traducido. Lo importante es que no haya valores misteriosos.
 

@@ -18,12 +18,12 @@ En la encuesta ficticia que vamos a usar durante el libro, cada fila corresponde
 ::: {.table-responsive}
 | id | turno | horas_estudio | procrastinacion | aprobo_parcial |
 |---|---|---:|---:|---|
-| 001 | mañana | 8 | 31 | sí |
-| 002 | noche | 3 | 42 | no |
-| 003 | tarde | 6 | 27 | sí |
+| 002 | mañana | 10.1 | 19.4 | sí |
+| 036 | tarde | 7.2 | 31.2 | sí |
+| 069 | noche | 3.3 | 39.8 | no |
 :::
 
-No hace falta memorizar esa tabla. Sí hace falta poder leerla en voz alta: “el caso 002 cursa de noche, estudia tres horas semanales, tiene un puntaje de procrastinación de 42 y no aprobó el parcial”. Si no podés hacer esa traducción, todavía no sabés qué hay en la base.
+No hace falta memorizar esa tabla. Sí hace falta poder leerla en voz alta: “el caso 069 cursa de noche, estudia 3.3 horas semanales, tiene un puntaje de procrastinación de 39.8 y no aprobó el parcial”. Si no podés hacer esa traducción, todavía no sabés qué hay en la base. Son tres casos de la base que vas a descargar en el @sec-jamovi. Ahí el turno mañana figura como `manana`, sin eñe.
 
 ## Tres preguntas por columna
 
@@ -37,7 +37,7 @@ La tercera pregunta conecta esta base con el plan de análisis del @sec-plan. Un
 
 ## El número no alcanza para saber qué tipo de variable es
 
-Un número puede ser una cantidad, una etiqueta o un código. Por eso `1 = mañana`, `2 = tarde` y `3 = noche` no convierten al turno en una variable continua. Por eso, sumar estos códigos o calcular su promedio no tiene sentido. Antes de hacer cuentas, preguntate si la distancia entre los valores representa algo real.
+Un número puede ser una cantidad, una etiqueta o un código. Por eso `1 = mañana`, `2 = tarde` y `3 = noche` no convierten al turno en una variable continua. Tampoco tiene sentido sumar esos códigos o calcular su promedio. Antes de hacer cuentas, preguntate si la distancia entre los valores representa algo real.
 
 En jamovi conviene separar dos decisiones. El **tipo de dato** (data type) describe cómo se guarda el valor, como entero, decimal o texto. El **nivel de medida** (measure type) indica cómo debe tratarse en el análisis, como nominal, ordinal, continua o ID. Al importar una base, jamovi hace una estimación automática; revisarla es parte de preparar la base, no un detalle técnico.
 

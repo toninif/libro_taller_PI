@@ -4,7 +4,7 @@
 
 [Leer el libro en línea](https://toninif.github.io/libro_taller_PI/)
 
-Este libro propone una manera de trabajar centrada pensar el análisis antes de tener los datos o abrir el programa. 
+Este libro propone una manera de trabajar centrada en pensar el análisis antes de tener los datos o abrir el programa.
 Está dirigido principalmente a estudiantes que empiezan a analizar datos y necesitan conectar las decisiones de su proyecto con lo que luego harán en jamovi.
 
 El objetivo no es enseñar una colección de pruebas aisladas ni mucho menos estadística. Eso ya lo deberían saber......
@@ -13,7 +13,7 @@ El objetivo no es enseñar una colección de pruebas aisladas ni mucho menos est
   <img src="meme_readme.png" alt="Perro con anteojos frente a fórmulas matemáticas" width="280">
 </p>
 
-El recorrido planteado intenta acompañar al estudiante de el momento en que formula una pregunta, define qué se quiere comparar o relacionar, organiza y documenta la base, 
+El recorrido planteado intenta acompañar al estudiante desde el momento en que formula una pregunta, define qué se quiere comparar o relacionar, organiza y documenta la base,
 selecciona un análisis, revisa sus supuestos, interpreta la salida y comunica el resultado.
 
 ## Qué incluye
@@ -25,7 +25,7 @@ selecciona un análisis, revisa sus supuestos, interpreta la salida y comunica e
 - Modelos para informar resultados siguiendo las convenciones de APA.
 - Plantillas, listas de control, bases sintéticas y archivos de práctica.
 
-Los datos de los ejemplos son sintéticos y sirven para practicar el procedimiento. Bajo ningún término representan una población real.
+Los datos de los ejemplos son sintéticos y sirven para practicar el procedimiento. Bajo ningún punto de vista representan una población real.
 
 ## Cómo está organizado
 

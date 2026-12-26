@@ -1,15 +1,147 @@
-# Para ir más lejos {.appendix}
+# Para ir más lejos {#sec-mas-lejos .appendix}
 
-Este apéndice queda como trabajo futuro, fuera del núcleo de la materia y de esta primera edición. Los tres temas de abajo no son necesarios para completar el recorrido de los capítulos 1 a 16; quedan anotados como próximos pasos para quien quiera seguir después de dominar los análisis centrales.
+Los capítulos del libro alcanzan para los proyectos de la materia. Este apéndice presenta tres análisis que vienen después, para cuando una pregunta no entra en el árbol del @sec-arbol. No hace falta que lo leas para completar el recorrido.
+
+La forma de trabajar es la misma. Primero la pregunta, después las variables y el diseño, y recién entonces el menú. Si vas a usar alguno de estos análisis en tu proyecto, incluilo en el plan (@sec-plan) antes de recolectar y consultalo con tu docente.
+
+::: {.table-responsive}
+| Si tu pregunta es… | Lo que cambia respecto del libro | Análisis |
+|---|---|---|
+| ¿Cuánto cambia un resultado por cada unidad de otra variable, o cuando hay varias variables a la vez? | Hay uno o más predictores de un resultado continuo | Regresión lineal |
+| ¿El efecto de un factor depende de otro? | Hay dos variables de agrupamiento en lugar de una | ANOVA factorial |
+| ¿Cambiaron las mismas personas en tres o más momentos? | Cada caso aporta tres o más mediciones | ANOVA de medidas repetidas |
+:::
 
 ## Regresión lineal
 
-*Pendiente para una próxima edición.*
+### Cuándo se usa
+
+La correlación del @sec-correlacion resume cuánto se relacionan dos variables. La regresión lineal (linear regression) usa esa misma relación para responder otra pregunta, cuánto cambia el resultado por cada unidad del predictor. También permite incluir varios predictores a la vez y estimar qué aporta cada uno cuando los demás se mantienen constantes.
+
+Usala cuando tu resultado es continuo y podés decir de antemano qué variable querés explicar y con cuáles. Si las dos variables cumplen el mismo papel y solo querés describir su relación, alcanza con la correlación.
+
+### Paso a paso en jamovi
+
+Abrí `Análisis → Regresión → Regresión Lineal`. Pasá el resultado a **Variable Dependiente**, los predictores continuos a **Covariables** y los categóricos a **Factores**. En **Ajuste del Modelo**, dejá tildado **R²** y pedí **Prueba F**. En **Coeficientes del Modelo**, pedí el **Intervalo de confianza** del estimador y el **Estimador estandarizado**.
+
+En **Comprobaciones de Supuestos**, tildá **Gráfica Q-Q de residuos** y **Gráficas de residuos**. Acá la normalidad se revisa sobre los residuos, que son las distancias entre cada caso y lo que el modelo espera para él. En las gráficas de residuos buscás una nube pareja, sin curva ni forma de embudo. Si incluís varios predictores, agregá **Estadísticas de colinealidad**, que avisan cuando dos de ellos dicen casi lo mismo.
+
+### Ejemplo trabajado
+
+Con `encuesta-estudiantes-limpia` (@sec-jamovi), empezá con un solo predictor. El resultado es `procrastinacion` y la covariable es `horas_estudio`, con los 72 casos.
+
+::: {.table-responsive}
+| | Estimador | IC 95 % | *t* | *p* |
+|---|---:|---:|---:|---:|
+| Constante | 37.82 | [34.72, 40.93] | 24.30 | < .001 |
+| `horas_estudio` | −0.78 | [−1.24, −0.33] | −3.43 | .001 |
+:::
+
+Cada hora semanal más de estudio se asocia con 0.78 puntos menos de procrastinación. La constante es el puntaje que la recta espera para alguien que no estudia ninguna hora. En la base no hay nadie así, por lo que no conviene interpretarla. El modelo da *R*² = .14, que es el *r* = −.38 del @sec-correlacion elevado al cuadrado, y el valor *p* también es el mismo. Es el mismo análisis con otra pregunta. La línea naranja de la @fig-correlacion-estudio es esta recta.
+
+Ahora agregá `trabaja` en **Factores**. Quedan 70 casos, porque dos tienen esa variable como dato faltante. jamovi compara cada categoría con una de referencia, que acá es `no`. Si reordenaste los niveles para reproducir los signos del @sec-dos-grupos, elegí `no` en **Niveles de Referencia**.
+
+::: {.table-responsive}
+| | Estimador | IC 95 % | *t* | *p* |
+|---|---:|---:|---:|---:|
+| Constante | 36.21 | [32.58, 39.85] | 19.87 | < .001 |
+| `horas_estudio` | −0.66 | [−1.12, −0.19] | −2.81 | .007 |
+| `trabaja` (sí − no) | 1.84 | [−0.20, 3.89] | 1.80 | .077 |
+:::
+
+El modelo completo da *F*(2, 67) = 7.95, *p* < .001, *R*² = .19. Fijate en `trabaja`. En el @sec-dos-grupos, la diferencia entre quienes trabajan y quienes no era de 2.75 puntos, con *p* = .009. Acá baja a 1.84 y su intervalo incluye el cero. No es una contradicción. Quienes trabajan estudian menos horas (5.8 por semana en promedio, contra 7.2), así que las dos variables comparten parte de lo que explican. La t pregunta cuánto difieren los grupos. La regresión pregunta cuánto difieren si comparás personas que estudian la misma cantidad de horas.
+
+Por eso conviene decidir los predictores en el plan. Si los vas sacando y poniendo hasta que alguno sea significativo, volvés a los senderos que se bifurcan del @sec-pregunta.
+
+### Cómo informarlo en APA
+
+> Las horas de estudio y la situación laboral explicaron en conjunto el 19 % de la variación en procrastinación, *F*(2, 67) = 7.95, *p* < .001, *R*² = .19. A igual situación laboral, cada hora más de estudio se asoció con 0.66 puntos menos, *b* = −0.66, IC 95 % [−1.12, −0.19], *t*(67) = −2.81, *p* = .007. La diferencia entre quienes trabajan y quienes no, a igual cantidad de horas de estudio, no fue concluyente, *b* = 1.84, IC 95 % [−0.20, 3.89], *t*(67) = 1.80, *p* = .077.
+
+“Explicar” acá habla de variación compartida dentro del modelo y no de causas. Una encuesta como esta no permite decir que estudiar más reduce la procrastinación, por más predictores que agregues.
 
 ## ANOVA factorial
 
-*Pendiente para una próxima edición.*
+### Cuándo se usa
+
+El @sec-anova compara los grupos de una sola variable. El ANOVA factorial (factorial ANOVA) usa dos o más variables de agrupamiento a la vez. Lo que agrega es la **interacción** (interaction), que responde si el efecto de un factor depende del otro. Por ejemplo, si la diferencia entre quienes trabajan y quienes no es la misma en los tres turnos.
+
+Usalo cuando esa pregunta esté en tu plan. Cada combinación de categorías forma una celda y todas necesitan casos suficientes. Con dos turnos y dos situaciones laborales hay cuatro celdas, con tres turnos hay seis. Contalas antes de recolectar.
+
+### Paso a paso en jamovi
+
+Abrí `Análisis → ANOVA → ANOVA`. Pasá `procrastinacion` a **Variable Dependiente** y `turno` y `trabaja` a **Factores Fijos**. jamovi agrega la interacción por su cuenta. En **Tamaño del efecto**, tildá **η² parcial**. En **Comprobaciones de Supuestos**, pedí **Prueba de homogeneidad**, **Prueba de Normalidad** y **Gráfica Q-Q**.
+
+Para ver el gráfico, abrí **Medias Marginales Estimadas** y pasá los dos factores juntos a **Término 1**. Para comparar los turnos entre sí, pasá `turno` en **Pruebas post hoc** y dejá la corrección de **Tukey**.
+
+### Ejemplo trabajado
+
+Con la misma base quedan 70 casos, entre 11 y 12 por celda. Esta es la tabla de medias, con el desvío estándar entre paréntesis y la diferencia calculada antes de redondear.
+
+::: {.table-responsive}
+| Turno | No trabaja | Trabaja | Diferencia |
+|---|---:|---:|---:|
+| Mañana | 27.45 (4.93) | 30.98 (3.03) | 3.53 |
+| Tarde | 31.82 (2.90) | 35.62 (2.61) | 3.80 |
+| Noche | 35.16 (3.04) | 36.13 (3.17) | 0.96 |
+:::
+
+::: {.table-responsive}
+| Efecto | *F* | *gl* | *p* | η² parcial |
+|---|---:|---:|---:|---:|
+| `turno` | 22.45 | 2, 64 | < .001 | .41 |
+| `trabaja` | 11.95 | 1, 64 | < .001 | .16 |
+| `turno` × `trabaja` | 1.27 | 2, 64 | .287 | .04 |
+:::
+
+Levene no indica varianzas desiguales, *F*(5, 64) = 1.71, *p* = .144.
+
+Empezá siempre por la interacción, porque define cómo se lee el resto. En la tabla de medias, la diferencia entre quienes trabajan y quienes no parece achicarse a la noche. Sin embargo, la interacción no es significativa. Con unos 12 casos por celda, una variación así puede aparecer por azar, y estos datos no alcanzan para afirmar que el efecto de trabajar dependa del turno. Tampoco demuestran que sea igual en los tres.
+
+Sin evidencia de interacción, podés leer cada factor por separado. Quienes trabajan procrastinan más, con 2.76 puntos de diferencia promediando los turnos. Entre turnos, Tukey repite lo que viste en el @sec-anova. Tarde y noche superan a mañana, las dos con *p* < .001, y no difieren entre sí de manera concluyente, *p* = .126.
+
+Si la interacción fuera significativa, no alcanzaría con informar los promedios generales. Tendrías que describir el efecto de un factor dentro de cada nivel del otro.
+
+![Medias de procrastinación por turno y situación laboral, con sus intervalos de confianza del 95 %. Dos líneas paralelas indicarían que la diferencia entre quienes trabajan y quienes no es la misma en todos los turnos. Acá se acercan a la noche, pero los intervalos son anchos y la interacción no es concluyente.](figuras/a1-anova-factorial.svg){#fig-anova-factorial}
+
+### Cómo informarlo en APA
+
+> La procrastinación difirió según el turno, *F*(2, 64) = 22.45, *p* < .001, η²~p~ = .41, y según la situación laboral, *F*(1, 64) = 11.95, *p* < .001, η²~p~ = .16. No hubo evidencia concluyente de interacción entre ambos factores, *F*(2, 64) = 1.27, *p* = .287, η²~p~ = .04. Quienes trabajan presentaron puntajes más altos que quienes no trabajan, y los turnos tarde y noche, más altos que el turno mañana (Tukey, *ps* < .001).
+
+El η² parcial compara cada efecto solo con la variación que queda sin explicar. No es el mismo η² del @sec-anova, así que aclarar cuál informás evita comparaciones equivocadas.
 
 ## ANOVA de medidas repetidas
 
-*Pendiente para una próxima edición.*
+### Cuándo se usa
+
+La t pareada del @sec-dos-grupos compara dos mediciones de las mismas personas. El ANOVA de medidas repetidas (repeated measures ANOVA) extiende esa idea a tres o más, por ejemplo antes de un taller, al terminar y un mes después. Como cada persona se compara consigo misma, las diferencias estables entre personas no se confunden con el cambio que querés estudiar.
+
+Cada fila sigue siendo una persona y cada momento ocupa una columna. Quien falta en un momento queda fuera del análisis completo, así que prevé en el diseño cómo vas a sostener la participación.
+
+### Paso a paso en jamovi
+
+Abrí `Análisis → ANOVA → ANOVA de Medidas Repetidas`. En **Factores de Medidas Repetidas**, escribí el nombre del factor (por ejemplo, `momento`) y el de cada nivel. Después arrastrá cada columna a su lugar en **Celdas de Medidas Repetidas**. En **Tamaño del efecto**, tildá **η² parcial**.
+
+En **Comprobaciones de Supuestos**, pedí **Pruebas de esfericidad** y **Gráfica Q-Q**. La esfericidad (sphericity) pide que las diferencias entre cada par de momentos tengan una dispersión parecida. Es el supuesto que aparece recién con tres mediciones. Si no se cumple, tildá **Greenhouse-Geisser** en **Correcciones de esfericidad** e informá esa fila. Para saber entre qué momentos hubo cambio, usá **Pruebas post hoc**.
+
+### Ejemplo trabajado
+
+La base del taller tiene dos momentos, así que sirve para ver de dónde sale este análisis, pero no para mostrar la esfericidad ni las comparaciones entre momentos. Con `taller-organizacion-prepost`, cargá `organizacion_pre` y `organizacion_post` como los dos niveles de `momento`.
+
+El resultado es *F*(1, 31) = 61.27, *p* < .001, η² parcial = .66. En el @sec-dos-grupos, la t pareada de estos mismos datos dio *t*(31) = 7.83. Si elevás 7.83 al cuadrado llegás a 61.3, que es este *F* salvo el redondeo, y el valor *p* es idéntico. Con dos momentos, los dos análisis son el mismo. La esfericidad, además, se cumple siempre, y jamovi lo aclara al pie de esa tabla.
+
+Con tres momentos o más, *F* dice si hubo algún cambio, y las comparaciones post hoc muestran entre cuáles. Es la misma lógica en dos pasos del @sec-anova.
+
+### Cómo informarlo en APA
+
+Para tu propio análisis, podés partir de esta frase con huecos.
+
+> **[Variable]** [cambió / no cambió de manera concluyente] entre los **[cantidad]** momentos, *F*(\_\_\_, \_\_\_) = \_\_\_, *p* = \_\_\_, η²~p~ = \_\_\_. Las comparaciones de Tukey mostraron que **[momento]** [superó / fue menor que] **[momento]**, *p* = \_\_\_.
+
+Si usaste la corrección de Greenhouse-Geisser, nombrala y conservá los grados de libertad con decimales. Informá también la media y el desvío de cada momento. Y acordate de que un cambio en el tiempo sin grupo de comparación no alcanza para atribuirlo al taller, porque en ese período pasaron otras cosas.
+
+## Autochequeo
+
+1. ¿Tu pregunta necesita de verdad uno de estos análisis, o se responde con los del @sec-arbol?
+2. ¿Definiste los predictores, los factores y las interacciones en el plan, antes de mirar los datos?
+3. ¿Contaste cuántos casos vas a tener por celda o por momento?
+4. ¿Podés explicar con tus palabras qué significa cada coeficiente o cada efecto que vas a informar?
